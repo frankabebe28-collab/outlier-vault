@@ -95,6 +95,7 @@
 const $ = id => document.getElementById(id);
 let all = [], shown = [], page = 0;
 const PAGE = 100;
+const sc = s => s >= 100 ? Math.round(s).toLocaleString() : s;
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'') + 'M' : n >= 1e3 ? Math.round(n/1e3) + 'K' : String(n);
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const dur = s => { const h = Math.floor(s/3600), m = Math.floor(s%3600/60); return h ? `${h}h ${m}m` : `${m} min`; };
@@ -124,7 +125,7 @@ function render() {
   if (!shown.length) $('list').innerHTML = '<div class="empty">No outliers match. Try fewer words or a lower minimum.</div>';
   $('list').insertAdjacentHTML('beforeend', slice.map((v, i) => `
     <div class="row" data-i="${page * PAGE + i}">
-      <div class="score ${v.s >= 50 ? 'huge' : v.s >= 20 ? 'big' : ''}">${v.s}×</div>
+      <div class="score ${v.s >= 50 ? 'huge' : v.s >= 20 ? 'big' : ''}">${sc(v.s)}×</div>
       <div><div class="title">${esc(v.t)}</div>
         <div class="sub"><b>${esc(v.c)}</b> · ${fmt(v.v)} views · usually ${fmt(v.m)} · ${ago(v.d)}</div></div>
       <span class="tag">${esc(v.n)}</span>
@@ -139,7 +140,7 @@ function open(v) {
   $('media').querySelector('.play').onclick = () => play(v);
   $('d-play').onclick = () => play(v);
   $('d-title').textContent = v.t;
-  $('d-stats').innerHTML = `<span><b>${v.s}×</b> outlier</span><span><b>${fmt(v.v)}</b> views</span>
+  $('d-stats').innerHTML = `<span><b>${sc(v.s)}×</b> outlier</span><span><b>${fmt(v.v)}</b> views</span>
     <span>channel usually gets <b>${fmt(v.m)}</b></span><span><b>${fmt(v.subs || 0)}</b> subs</span>
     <span>${dur(v.dur)}</span><span>${v.d}</span><span>${esc(v.n)}</span>`;
   $('d-channel').href = v.cid ? `https://www.youtube.com/channel/${v.cid}` : `https://www.youtube.com/results?search_query=${encodeURIComponent(v.c)}&sp=EgIQAg%3D%3D`;
