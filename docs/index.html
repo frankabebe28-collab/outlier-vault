@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outlier Vault</title>
+<style>
+  :root { --bg:#0e0f12; --panel:#16181d; --line:#262a31; --text:#eceef2; --dim:#9aa1ad; --accent:#ffd014; --hot:#ff5a36; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:rgba(14,15,18,.96); border-bottom:1px solid var(--line); padding:14px 20px; }
+  .top { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; max-width:1100px; margin:0 auto; }
+  h1 { font-size:20px; margin:0; letter-spacing:.2px; }
+  h1 span { color:var(--accent); }
+  .meta { color:var(--dim); font-size:13px; }
+  .controls { display:flex; gap:10px; flex-wrap:wrap; max-width:1100px; margin:12px auto 0; }
+  input, select { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:9px 11px; font-size:14px; }
+  input[type=search] { flex:1 1 320px; }
+  input:focus, select:focus { outline:none; border-color:var(--accent); }
+  main { max-width:1100px; margin:0 auto; padding:10px 20px 60px; }
+  .row { display:grid; grid-template-columns:74px 1fr auto; gap:14px; align-items:center; padding:12px 10px; border-bottom:1px solid var(--line); cursor:pointer; border-radius:8px; }
+  .row:hover { background:var(--panel); }
+  .score { font-weight:800; font-size:17px; text-align:center; padding:6px 0; border-radius:8px; background:#22252c; color:var(--accent); }
+  .score.big { background:var(--accent); color:#111; }
+  .score.huge { background:var(--hot); color:#fff; }
+  .title { font-weight:600; }
+  .sub { color:var(--dim); font-size:13px; margin-top:2px; }
+  .sub b { color:var(--text); font-weight:500; }
+  .tag { font-size:12px; color:var(--dim); border:1px solid var(--line); border-radius:20px; padding:2px 9px; white-space:nowrap; }
+  .more { display:block; margin:22px auto; background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:10px 22px; cursor:pointer; font-size:14px; }
+  .empty { color:var(--dim); text-align:center; padding:60px 10px; }
+  /* detail panel */
+  .overlay { position:fixed; inset:0; background:rgba(0,0,0,.72); display:none; align-items:center; justify-content:center; z-index:10; padding:20px; }
+  .overlay.open { display:flex; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; width:min(860px,100%); max-height:94vh; overflow:auto; }
+  .media { position:relative; aspect-ratio:16/9; background:#000; border-radius:14px 14px 0 0; overflow:hidden; }
+  .media img, .media iframe { width:100%; height:100%; display:block; border:0; object-fit:cover; }
+  .play { position:absolute; inset:0; margin:auto; width:84px; height:84px; border-radius:50%; border:0; background:rgba(255,0,0,.92); cursor:pointer; }
+  .play::after { content:""; position:absolute; left:34px; top:26px; border-left:24px solid #fff; border-top:16px solid transparent; border-bottom:16px solid transparent; }
+  .info { padding:18px 20px 22px; }
+  .info h2 { margin:0 0 8px; font-size:20px; line-height:1.3; }
+  .stats { display:flex; gap:18px; flex-wrap:wrap; color:var(--dim); font-size:14px; margin:10px 0 16px; }
+  .stats b { color:var(--text); }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; }
+  .btn { text-decoration:none; color:#111; background:var(--accent); padding:10px 16px; border-radius:8px; font-weight:600; font-size:14px; border:0; cursor:pointer; }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); }
+  .close { position:absolute; top:10px; right:10px; z-index:2; background:rgba(0,0,0,.6); color:#fff; border:0; border-radius:50%; width:34px; height:34px; font-size:18px; cursor:pointer; }
+  @media (max-width:600px){ .row{grid-template-columns:60px 1fr} .row .tag{display:none} }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Outlier <span>Vault</span></h1>
+    <div class="meta" id="meta">Loading…</div>
+  </div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search a title, keyword or channel…" autocomplete="off">
+    <select id="niche"><option value="">All niches</option></select>
+    <select id="min">
+      <option value="5">5× and up</option><option value="10">10× and up</option>
+      <option value="20">20× and up</option><option value="50">50× and up</option>
+    </select>
+    <select id="age">
+      <option value="183">Last 6 months</option><option value="90">Last 3 months</option>
+      <option value="30">Last 30 days</option><option value="7">Last 7 days</option>
+    </select>
+    <select id="sort">
+      <option value="s">Biggest outlier</option><option value="v">Most views</option><option value="d">Newest</option>
+    </select>
+  </div>
+</header>
+<main>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</main>
+
+<div class="overlay" id="overlay">
+  <div class="card" style="position:relative">
+    <button class="close" id="close" aria-label="Close">✕</button>
+    <div class="media" id="media"></div>
+    <div class="info">
+      <h2 id="d-title"></h2>
+      <div class="stats" id="d-stats"></div>
+      <div class="btns">
+        <button class="btn" id="d-play">▶ Play video</button>
+        <a class="btn ghost" id="d-channel" target="_blank" rel="noopener">Open channel</a>
+        <a class="btn ghost" id="d-yt" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let all = [], shown = [], page = 0;
+const PAGE = 100;
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'') + 'M' : n >= 1e3 ? Math.round(n/1e3) + 'K' : String(n);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dur = s => { const h = Math.floor(s/3600), m = Math.floor(s%3600/60); return h ? `${h}h ${m}m` : `${m} min`; };
+const ago = d => { const days = Math.round((Date.now() - new Date(d)) / 864e5); return days < 1 ? 'today' : days < 30 ? days + 'd ago' : Math.round(days/30) + 'mo ago'; };
+
+fetch('data/outliers.json', {cache:'no-store'}).then(r => r.json()).then(data => {
+  all = data.videos || [];
+  const niches = [...new Set(all.map(v => v.n))].sort();
+  niches.forEach(n => $('niche').insertAdjacentHTML('beforeend', `<option>${esc(n)}</option>`));
+  const when = data.updated ? new Date(data.updated).toLocaleDateString(undefined, {day:'numeric', month:'short', year:'numeric'}) : '—';
+  $('meta').textContent = `${all.length.toLocaleString()} outliers · updated ${when}` + (data.phase === 'fill' ? ' · filling up daily' : ' · updates weekly');
+  apply();
+}).catch(() => { $('meta').textContent = 'No data yet'; $('list').innerHTML = '<div class="empty">The first collection hasn\'t run yet. Check back after tonight\'s run.</div>'; });
+
+function apply() {
+  const q = $('q').value.trim().toLowerCase(), niche = $('niche').value, min = +$('min').value, age = +$('age').value, sort = $('sort').value;
+  const cutoff = new Date(Date.now() - age * 864e5).toISOString().slice(0,10);
+  const words = q.split(/\s+/).filter(Boolean);
+  shown = all.filter(v => v.s >= min && v.d >= cutoff && (!niche || v.n === niche) &&
+    words.every(w => (v.t + ' ' + v.c).toLowerCase().includes(w)));
+  shown.sort((a,b) => sort === 'd' ? b.d.localeCompare(a.d) : b[sort] - a[sort]);
+  page = 0; $('list').innerHTML = ''; render();
+}
+
+function render() {
+  const slice = shown.slice(page * PAGE, (page + 1) * PAGE);
+  if (!shown.length) $('list').innerHTML = '<div class="empty">No outliers match. Try fewer words or a lower minimum.</div>';
+  $('list').insertAdjacentHTML('beforeend', slice.map((v, i) => `
+    <div class="row" data-i="${page * PAGE + i}">
+      <div class="score ${v.s >= 50 ? 'huge' : v.s >= 20 ? 'big' : ''}">${v.s}×</div>
+      <div><div class="title">${esc(v.t)}</div>
+        <div class="sub"><b>${esc(v.c)}</b> · ${fmt(v.v)} views · usually ${fmt(v.m)} · ${ago(v.d)}</div></div>
+      <span class="tag">${esc(v.n)}</span>
+    </div>`).join(''));
+  page++;
+  $('more').hidden = page * PAGE >= shown.length;
+}
+
+function open(v) {
+  $('media').innerHTML = `<img src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'" alt="">
+    <button class="play" aria-label="Play"></button>`;
+  $('media').querySelector('.play').onclick = () => play(v);
+  $('d-play').onclick = () => play(v);
+  $('d-title').textContent = v.t;
+  $('d-stats').innerHTML = `<span><b>${v.s}×</b> outlier</span><span><b>${fmt(v.v)}</b> views</span>
+    <span>channel usually gets <b>${fmt(v.m)}</b></span><span><b>${fmt(v.subs || 0)}</b> subs</span>
+    <span>${dur(v.dur)}</span><span>${v.d}</span><span>${esc(v.n)}</span>`;
+  $('d-channel').href = v.cid ? `https://www.youtube.com/channel/${v.cid}` : `https://www.youtube.com/results?search_query=${encodeURIComponent(v.c)}&sp=EgIQAg%3D%3D`;
+  $('d-channel').textContent = `Open channel: ${v.c}`;
+  $('d-yt').href = `https://www.youtube.com/watch?v=${v.id}`;
+  $('overlay').classList.add('open');
+}
+function play(v) {
+  $('media').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+}
+function close() { $('overlay').classList.remove('open'); $('media').innerHTML = ''; }
+
+$('list').addEventListener('click', e => { const r = e.target.closest('.row'); if (r) open(shown[+r.dataset.i]); });
+$('more').onclick = render;
+$('close').onclick = close;
+$('overlay').onclick = e => { if (e.target.id === 'overlay') close(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+let t; $('q').oninput = () => { clearTimeout(t); t = setTimeout(apply, 150); };
+['niche','min','age','sort'].forEach(id => $(id).onchange = apply);
+</script>
+</body>
+</html>

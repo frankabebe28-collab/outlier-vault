@@ -1,0 +1,12 @@
+{
+  "Business": ["how I built my business", "how to start a business", "small business growth", "business lessons", "how I made my first million", "scaling a business", "entrepreneur advice", "online business"],
+  "Agency & Freelance": ["how to start an agency", "SMMA", "content agency", "how to get clients", "freelancing tips", "cold outreach", "lead generation", "how I sign clients"],
+  "Marketing & Sales": ["marketing strategy", "sales tips", "copywriting", "email marketing", "paid ads strategy", "how to sell anything", "offer creation", "branding explained"],
+  "YouTube & Creators": ["how to grow on YouTube", "YouTube algorithm", "YouTube thumbnails", "how to go viral", "faceless YouTube channel", "content creation tips", "personal brand", "Instagram growth"],
+  "AI & Tech": ["AI tools", "ChatGPT tutorial", "Claude AI", "AI automation business", "learn to code", "AI agents", "tech explained", "no code tools"],
+  "Money & Investing": ["personal finance", "investing for beginners", "stock market explained", "how to save money", "passive income", "real estate investing", "crypto explained", "financial freedom"],
+  "Fitness & Health": ["how to lose fat", "build muscle", "workout program", "nutrition science", "fitness coach advice", "health science explained", "sleep science", "longevity"],
+  "Mind & Self-Improvement": ["self improvement", "discipline", "productivity system", "psychology explained", "how to stop procrastinating", "habits that changed my life", "motivation", "dopamine detox"],
+  "Career & Skills": ["career advice", "how to get a job", "public speaking", "communication skills", "negotiation", "study tips", "learn a language", "writing tips"],
+  "Science & History": ["science explained", "history documentary", "space explained", "economics explained", "how things work", "geography explained", "engineering explained", "biology explained"]
+}

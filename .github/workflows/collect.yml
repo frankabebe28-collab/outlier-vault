@@ -1,0 +1,39 @@
+name: Collect outliers
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every day 03:17 UTC (06:17 Addis). The script itself skips non-Mondays once in weekly mode.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if it's not Monday (weekly mode)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python collect.py ${{ inputs.force && '--force' || '' }}
+      - name: Save results
+        run: |
+          git config user.name "outlier-bot"
+          git config user.email "outlier-bot@users.noreply.github.com"
+          git add docs/data state
+          git diff --cached --quiet || git commit -m "Outliers update $(date -u +%F)"
+          git push

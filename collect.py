@@ -1,0 +1,235 @@
+"""Outlier collector: finds English educational long-form YouTube videos that got
+5x+ their channel's usual views in the last 6 months, and saves them for the site.
+
+Runs on GitHub Actions. Needs the env var YT_API_KEY.
+Phase "fill": runs every day until the database is big enough.
+Phase "weekly": then runs once a week (Mondays) and refreshes view counts.
+"""
+import json, os, re, statistics, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+
+API = "https://www.googleapis.com/youtube/v3/"
+KEY = os.environ.get("YT_API_KEY", "")
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(ROOT, "docs", "data", "outliers.json")
+STATE = os.path.join(ROOT, "state", "state.json")
+SEEDS = os.path.join(ROOT, "seeds.json")
+
+MIN_SCORE = 5.0          # outlier threshold (views / channel median)
+MIN_VIEWS = 5000         # ignore tiny videos
+MIN_SECONDS = 181        # long-form only (Shorts can be up to 3 min)
+MIN_BASELINE_VIDEOS = 5  # channel needs this many long videos to judge
+MAX_AGE_DAYS = 183       # last 6 months
+DAILY_BUDGET = 9000      # of the free 10,000 quota units/day
+FILL_TARGET = 4000       # switch to weekly when this many outliers...
+FILL_MAX_DAYS = 21       # ...or after this many days, whichever first
+CHANNEL_CACHE_DAYS = 14
+# YouTube categories that are NOT educational: film, autos, music, pets, sports,
+# travel, gaming, comedy, entertainment, news, shows, trailers
+EXCLUDED_CATS = {"1", "2", "10", "15", "17", "19", "20", "23", "24", "25", "30", "43", "44"}
+
+units = 0
+
+
+class QuotaDone(Exception):
+    pass
+
+
+def call(endpoint, cost, **params):
+    global units
+    if units + cost > DAILY_BUDGET:
+        raise QuotaDone()
+    params["key"] = KEY
+    url = API + endpoint + "?" + urllib.parse.urlencode(params)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                units += cost
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "ignore")
+            if e.code == 403 and "quota" in body.lower():
+                raise QuotaDone()
+            if e.code in (500, 503) and attempt < 2:
+                time.sleep(3)
+                continue
+            print(f"API error {e.code} on {endpoint}: {body[:200]}", file=sys.stderr)
+            units += cost
+            return {}
+        except Exception as e:  # network hiccup
+            if attempt < 2:
+                time.sleep(3)
+                continue
+            print(f"Network error on {endpoint}: {e}", file=sys.stderr)
+            return {}
+
+
+def iso_seconds(d):
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    if not m:
+        return 0
+    dd, h, mi, s = (int(x or 0) for x in m.groups())
+    return dd * 86400 + h * 3600 + mi * 60 + s
+
+
+def looks_english(snip):
+    lang = (snip.get("defaultAudioLanguage") or snip.get("defaultLanguage") or "").lower()
+    if lang:
+        return lang.startswith("en")
+    title = snip.get("title", "")
+    letters = [c for c in title if c.isalpha()]
+    return bool(letters) and sum(c.isascii() for c in letters) / len(letters) > 0.95
+
+
+def load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save(path, obj, compact=False):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(obj, f, separators=(",", ":") if compact else None, indent=None if compact else 1)
+
+
+def video_details(ids):
+    out = {}
+    for i in range(0, len(ids), 50):
+        r = call("videos", 1, part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50]), maxResults=50)
+        for it in r.get("items", []):
+            out[it["id"]] = it
+    return out
+
+
+def channel_baseline(cid, cache, now):
+    c = cache.get(cid)
+    if c and (now - datetime.fromisoformat(c["at"])).days < CHANNEL_CACHE_DAYS:
+        return c
+    r = call("channels", 1, part="contentDetails,snippet,statistics", id=cid)
+    items = r.get("items", [])
+    if not items:
+        cache[cid] = {"at": now.isoformat(), "median": None}
+        return cache[cid]
+    ch = items[0]
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    pl = call("playlistItems", 1, part="contentDetails", playlistId=uploads, maxResults=50)
+    vids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
+    det = video_details(vids) if vids else {}
+    views = []
+    for v in det.values():
+        secs = iso_seconds(v["contentDetails"].get("duration"))
+        published = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+        if secs >= MIN_SECONDS and (now - published).days >= 7 and "viewCount" in v.get("statistics", {}):
+            views.append(int(v["statistics"]["viewCount"]))
+    median = statistics.median(views) if len(views) >= MIN_BASELINE_VIDEOS else None
+    cache[cid] = {
+        "at": now.isoformat(),
+        "median": median,
+        "name": ch["snippet"]["title"],
+        "subs": int(ch["statistics"].get("subscriberCount", 0) or 0),
+    }
+    return cache[cid]
+
+
+def build_jobs(seeds, now):
+    """Every (query, duration, month-window) combo, in a fixed order."""
+    jobs = []
+    for month in range(6):
+        for dur in ("medium", "long"):
+            for niche, queries in seeds.items():
+                for q in queries:
+                    jobs.append((niche, q, dur, month))
+    return jobs
+
+
+def run(force=False):
+    now = datetime.now(timezone.utc)
+    state = load(STATE, {})
+    state.setdefault("started", now.isoformat())
+    state.setdefault("phase", "fill")
+    state.setdefault("pointer", 0)
+    state.setdefault("channels", {})
+    db = {o["id"]: o for o in load(DATA, {"videos": []}).get("videos", [])}
+
+    started = datetime.fromisoformat(state["started"])
+    if state["phase"] == "fill" and (len(db) >= FILL_TARGET or (now - started).days >= FILL_MAX_DAYS):
+        state["phase"] = "weekly"
+    if state["phase"] == "weekly" and now.weekday() != 0 and not force:
+        print("Weekly phase: today is not Monday, nothing to do.")
+        return
+
+    seeds = load(SEEDS, {})
+    jobs = build_jobs(seeds, now)
+    cutoff = now - timedelta(days=MAX_AGE_DAYS)
+    added = 0
+    searches = 0
+
+    try:
+        # Weekly phase: refresh views of what we already have (cheap: 1 unit per 50).
+        if state["phase"] == "weekly" and db:
+            fresh = video_details(list(db))
+            for vid, it in fresh.items():
+                o = db[vid]
+                o["v"] = int(it["statistics"].get("viewCount", o["v"]))
+                if o.get("m"):
+                    o["s"] = round(o["v"] / o["m"], 1)
+
+        while True:
+            niche, q, dur, month = jobs[state["pointer"] % len(jobs)]
+            win_end = now - timedelta(days=30 * month)
+            win_start = now - timedelta(days=30 * (month + 1))
+            r = call("search", 100, part="snippet", type="video", q=q, maxResults=50,
+                     videoDuration=dur, relevanceLanguage="en", order="viewCount",
+                     publishedAfter=win_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                     publishedBefore=win_end.strftime("%Y-%m-%dT%H:%M:%SZ"))
+            state["pointer"] += 1
+            searches += 1
+            ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
+            ids = [i for i in ids if i not in db]
+            if not ids:
+                continue
+            det = video_details(ids)
+            for vid, v in det.items():
+                sn, st = v["snippet"], v.get("statistics", {})
+                secs = iso_seconds(v["contentDetails"].get("duration"))
+                views = int(st.get("viewCount", 0) or 0)
+                pub = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+                if (secs < MIN_SECONDS or views < MIN_VIEWS or pub < cutoff
+                        or sn.get("categoryId") in EXCLUDED_CATS or not looks_english(sn)
+                        or sn.get("liveBroadcastContent") not in (None, "none")):
+                    continue
+                base = channel_baseline(sn["channelId"], state["channels"], now)
+                if not base.get("median"):
+                    continue
+                score = views / base["median"]
+                if score < MIN_SCORE:
+                    continue
+                db[vid] = {
+                    "id": vid, "t": sn["title"], "c": sn["channelTitle"], "cid": sn["channelId"],
+                    "v": views, "m": int(base["median"]), "s": round(score, 1),
+                    "subs": base.get("subs", 0), "d": sn["publishedAt"][:10],
+                    "dur": secs, "n": niche, "q": q,
+                }
+                added += 1
+    except QuotaDone:
+        pass
+
+    # Drop videos older than 6 months and old channel cache entries.
+    db = {k: o for k, o in db.items() if o["d"] >= cutoff.strftime("%Y-%m-%d")}
+    state["channels"] = {k: c for k, c in state["channels"].items()
+                         if (now - datetime.fromisoformat(c["at"])).days < 60}
+    state["last_run"] = {"at": now.isoformat(), "added": added, "searches": searches, "units": units,
+                         "phase": state["phase"], "total": len(db)}
+    videos = sorted(db.values(), key=lambda o: -o["s"])
+    save(DATA, {"updated": now.isoformat(), "phase": state["phase"], "count": len(videos), "videos": videos}, compact=True)
+    save(STATE, state)
+    print(json.dumps(state["last_run"]))
+
+
+if __name__ == "__main__":
+    if not KEY:
+        sys.exit("Missing YT_API_KEY")
+    run(force="--force" in sys.argv)
