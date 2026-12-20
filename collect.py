@@ -21,11 +21,13 @@ MIN_SECONDS = 181        # long-form only (Shorts can be up to 3 min)
 MIN_BASELINE_VIDEOS = 5  # channel needs this many long videos to judge
 MAX_AGE_DAYS = 183       # last 6 months
 DAILY_BUDGET = 9000      # of the free 10,000 quota units/day
-FILL_TARGET = 4000       # switch to weekly when this many outliers...
-FILL_MAX_DAYS = 21       # ...or after this many days, whichever first
+FILL_TARGET = 8000       # switch to weekly when this many outliers...
+FILL_MAX_DAYS = 30       # ...or after this many days, whichever first
 CHANNEL_CACHE_DAYS = 14
 # YouTube categories that are NOT educational: film, autos, music, pets, sports,
 # travel, gaming, comedy, entertainment, news, shows, trailers
+# Keyword-free sweeps inside these categories catch topics no search term covers.
+SWEEP_CATS = {"27": "Education", "26": "How-to & Style", "28": "Science & Tech", "22": "People & Blogs"}
 EXCLUDED_CATS = {"1", "2", "10", "15", "17", "19", "20", "23", "24", "25", "30", "43", "44"}
 
 units = 0
@@ -130,19 +132,47 @@ def channel_baseline(cid, cache, now):
         "median": median,
         "name": ch["snippet"]["title"],
         "subs": int(ch["statistics"].get("subscriberCount", 0) or 0),
+        "uploads": det,  # used once for free extra catches, not saved
     }
     return cache[cid]
 
 
 def build_jobs(seeds, now):
-    """Every (query, duration, month-window) combo, in a fixed order."""
+    """Every (search, duration, month-window) combo, in a fixed order.
+    A search is a keyword in a niche, or a keyword-free sweep of a category."""
     jobs = []
     for month in range(6):
         for dur in ("medium", "long"):
+            for cat, name in SWEEP_CATS.items():
+                jobs.append((name, "", dur, month, cat))
             for niche, queries in seeds.items():
                 for q in queries:
-                    jobs.append((niche, q, dur, month))
+                    jobs.append((niche, q, dur, month, None))
     return jobs
+
+
+def consider(v, base, niche, q, cutoff, db):
+    """Add a video to the database if it is a qualifying outlier. Returns True if added."""
+    vid, sn, st = v["id"], v["snippet"], v.get("statistics", {})
+    if vid in db or not base.get("median"):
+        return False
+    secs = iso_seconds(v["contentDetails"].get("duration"))
+    views = int(st.get("viewCount", 0) or 0)
+    pub = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+    if (secs < MIN_SECONDS or views < MIN_VIEWS or pub < cutoff
+            or sn.get("categoryId") in EXCLUDED_CATS or not looks_english(sn)
+            or sn.get("liveBroadcastContent") not in (None, "none")):
+        return False
+    score = views / base["median"]
+    if score < MIN_SCORE:
+        return False
+    db[vid] = {
+        "id": vid, "t": sn["title"], "c": sn["channelTitle"], "cid": sn["channelId"],
+        "v": views, "m": int(base["median"]), "s": round(score, 1),
+        "subs": base.get("subs", 0), "d": sn["publishedAt"][:10],
+        "dur": secs, "n": niche, "q": q,
+    }
+    return True
 
 
 def run(force=False):
@@ -165,6 +195,7 @@ def run(force=False):
     jobs = build_jobs(seeds, now)
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
     added = 0
+    bonus = 0
     searches = 0
 
     try:
@@ -178,13 +209,19 @@ def run(force=False):
                     o["s"] = round(o["v"] / o["m"], 1)
 
         while True:
-            niche, q, dur, month = jobs[state["pointer"] % len(jobs)]
+            niche, q, dur, month, cat = jobs[state["pointer"] % len(jobs)]
             win_end = now - timedelta(days=30 * month)
             win_start = now - timedelta(days=30 * (month + 1))
-            r = call("search", 100, part="snippet", type="video", q=q, maxResults=50,
-                     videoDuration=dur, relevanceLanguage="en", order="viewCount",
-                     publishedAfter=win_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                     publishedBefore=win_end.strftime("%Y-%m-%dT%H:%M:%SZ"))
+            params = dict(part="snippet", type="video", maxResults=50, videoDuration=dur,
+                          relevanceLanguage="en", order="viewCount",
+                          publishedAfter=win_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                          publishedBefore=win_end.strftime("%Y-%m-%dT%H:%M:%SZ"))
+            if q:
+                params["q"] = q
+            if cat:
+                params["videoCategoryId"] = cat
+                params["regionCode"] = "US"
+            r = call("search", 100, **params)
             state["pointer"] += 1
             searches += 1
             ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
@@ -193,27 +230,19 @@ def run(force=False):
                 continue
             det = video_details(ids)
             for vid, v in det.items():
-                sn, st = v["snippet"], v.get("statistics", {})
-                secs = iso_seconds(v["contentDetails"].get("duration"))
-                views = int(st.get("viewCount", 0) or 0)
-                pub = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
-                if (secs < MIN_SECONDS or views < MIN_VIEWS or pub < cutoff
-                        or sn.get("categoryId") in EXCLUDED_CATS or not looks_english(sn)
-                        or sn.get("liveBroadcastContent") not in (None, "none")):
+                sn = v["snippet"]
+                if sn.get("categoryId") in EXCLUDED_CATS or not looks_english(sn):
                     continue
                 base = channel_baseline(sn["channelId"], state["channels"], now)
-                if not base.get("median"):
-                    continue
-                score = views / base["median"]
-                if score < MIN_SCORE:
-                    continue
-                db[vid] = {
-                    "id": vid, "t": sn["title"], "c": sn["channelTitle"], "cid": sn["channelId"],
-                    "v": views, "m": int(base["median"]), "s": round(score, 1),
-                    "subs": base.get("subs", 0), "d": sn["publishedAt"][:10],
-                    "dur": secs, "n": niche, "q": q,
-                }
-                added += 1
+                if consider(v, base, niche, q, cutoff, db):
+                    added += 1
+                # Free extra catches: other hits in this channel's recent uploads.
+                uploads = base.pop("uploads", None)
+                if uploads:
+                    for u in uploads.values():
+                        if consider(u, base, niche, "channel scan", cutoff, db):
+                            added += 1
+                            bonus += 1
     except QuotaDone:
         pass
 
@@ -221,7 +250,7 @@ def run(force=False):
     db = {k: o for k, o in db.items() if o["d"] >= cutoff.strftime("%Y-%m-%d")}
     state["channels"] = {k: c for k, c in state["channels"].items()
                          if (now - datetime.fromisoformat(c["at"])).days < 60}
-    state["last_run"] = {"at": now.isoformat(), "added": added, "searches": searches, "units": units,
+    state["last_run"] = {"at": now.isoformat(), "added": added, "from_channel_scans": bonus, "searches": searches, "units": units,
                          "phase": state["phase"], "total": len(db)}
     videos = sorted(db.values(), key=lambda o: -o["s"])
     save(DATA, {"updated": now.isoformat(), "phase": state["phase"], "count": len(videos), "videos": videos}, compact=True)
