@@ -19,6 +19,8 @@ MIN_SCORE = 5.0          # outlier threshold (views / channel median)
 MIN_VIEWS = 5000         # ignore tiny videos
 MIN_SECONDS = 181        # long-form only (Shorts can be up to 3 min)
 MIN_BASELINE_VIDEOS = 5  # channel needs this many long videos to judge
+MIN_MEDIAN = 300         # channel must normally get at least this many views
+MIN_LIKE_RATE = 0.005    # likes/views; paid-ad videos get millions of views and almost no likes
 MAX_AGE_DAYS = 183       # last 6 months
 DAILY_BUDGET = 9000      # of the free 10,000 quota units/day
 FILL_TARGET = 8000       # switch to weekly when this many outliers...
@@ -154,7 +156,7 @@ def build_jobs(seeds, now):
 def consider(v, base, niche, q, cutoff, db):
     """Add a video to the database if it is a qualifying outlier. Returns True if added."""
     vid, sn, st = v["id"], v["snippet"], v.get("statistics", {})
-    if vid in db or not base.get("median"):
+    if vid in db or not base.get("median") or base["median"] < MIN_MEDIAN:
         return False
     secs = iso_seconds(v["contentDetails"].get("duration"))
     views = int(st.get("viewCount", 0) or 0)
@@ -163,6 +165,9 @@ def consider(v, base, niche, q, cutoff, db):
             or sn.get("categoryId") in EXCLUDED_CATS or not looks_english(sn)
             or sn.get("liveBroadcastContent") not in (None, "none")):
         return False
+    likes = int(st.get("likeCount", 0) or 0)  # hidden likes count as 0 (ads usually hide them)
+    if likes / views < MIN_LIKE_RATE:
+        return False
     score = views / base["median"]
     if score < MIN_SCORE:
         return False
@@ -170,7 +175,7 @@ def consider(v, base, niche, q, cutoff, db):
         "id": vid, "t": sn["title"], "c": sn["channelTitle"], "cid": sn["channelId"],
         "v": views, "m": int(base["median"]), "s": round(score, 1),
         "subs": base.get("subs", 0), "d": sn["publishedAt"][:10],
-        "dur": secs, "n": niche, "q": q,
+        "dur": secs, "n": niche, "q": q, "l": likes,
     }
     return True
 
@@ -199,12 +204,28 @@ def run(force=False):
     searches = 0
 
     try:
+        # One-time clean-up of entries saved before the ad/low-quality filters existed.
+        old = [k for k, o in db.items() if "l" not in o]
+        if old:
+            fresh = video_details(old)
+            for k in old:
+                it = fresh.get(k)
+                o = db[k]
+                likes = int(it["statistics"].get("likeCount", 0) or 0) if it else 0
+                views = int(it["statistics"].get("viewCount", o["v"])) if it else o["v"]
+                if not it or o["m"] < MIN_MEDIAN or likes / max(views, 1) < MIN_LIKE_RATE:
+                    del db[k]
+                else:
+                    o["l"], o["v"] = likes, views
+                    o["s"] = round(views / o["m"], 1)
+
         # Weekly phase: refresh views of what we already have (cheap: 1 unit per 50).
         if state["phase"] == "weekly" and db:
             fresh = video_details(list(db))
             for vid, it in fresh.items():
                 o = db[vid]
                 o["v"] = int(it["statistics"].get("viewCount", o["v"]))
+                o["l"] = int(it["statistics"].get("likeCount", o.get("l", 0)) or 0)
                 if o.get("m"):
                     o["s"] = round(o["v"] / o["m"], 1)
 
