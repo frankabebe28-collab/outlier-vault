@@ -2,7 +2,7 @@ name: Collect outliers
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # every day 03:17 UTC (06:17 Addis). The script itself skips non-Mondays once in weekly mode.
+    - cron: "17 9 * * *"   # every day 09:17 UTC (12:17 Addis), just after the YouTube quota resets at midnight Pacific. The script skips non-Mondays once in weekly mode.
   workflow_dispatch:
     inputs:
       force:
