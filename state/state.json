@@ -1,7 +1,7 @@
 {
  "started": "2026-12-20T20:57:14.338497+00:00",
  "phase": "fill",
- "pointer": 236,
+ "pointer": 302,
  "channels": {
   "UCmT69Nr6zmp4DMW3IZee6zw": {
    "at": "2026-12-20T20:57:14.338497+00:00",
@@ -24086,15 +24086,4725 @@
    "median": 38375,
    "name": "Jill's Home Hacks",
    "subs": 10200
+  },
+  "UCCUgqfJMsfsFPcK7Se6vC9w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1158,
+   "name": "YoungTom",
+   "subs": 1660
+  },
+  "UCs-Q3gjKBbmX7ndadEOagVQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 67,
+   "name": "Calm Shadow Explains",
+   "subs": 2
+  },
+  "UCXbNibkPBM3vzMHnly739PA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 68.0,
+   "name": "Extra Credit With Cosenza",
+   "subs": 18
+  },
+  "UChwJikp3RO8Rjvm6gJy_DQg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "A slice of Lizanya",
+   "subs": 313
+  },
+  "UCmfuP44HYl1E6MaJ3BPJuuw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Life Skills Atlas",
+   "subs": 0
+  },
+  "UCq-S_Crdf8fFgzxtIxq2gsg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Free Audiobook",
+   "subs": 22
+  },
+  "UCWVteG1Ny9p82unKbw4IPqw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Free Audiobook",
+   "subs": 0
+  },
+  "UC3asOUsRiJa6YCFTzyaNmzA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5732.0,
+   "name": "Sargol",
+   "subs": 171000
+  },
+  "UCzb-iJV8BMAs__lUaVCjaOw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 31259,
+   "name": "Laugh Universe",
+   "subs": 7860
+  },
+  "UC75gb_Y3HNvGEMcDU9g34dQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 12976,
+   "name": "Satisfying Japan",
+   "subs": 56500
+  },
+  "UCC2QExIQPXSzNhIoFNaW_Yg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9567.5,
+   "name": "Tool Deals Today",
+   "subs": 2420
+  },
+  "UCSDVoskGF6HE5o5fRC8_u6w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 27501,
+   "name": "Weird Hollywood Movie Facts",
+   "subs": 50100
+  },
+  "UCftcLVz-jtPXoH3cWUUDwYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 112947,
+   "name": "Bitwit",
+   "subs": 2340000
+  },
+  "UCbJ8oD5Gmh6CKv0GPpXpK8w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 401715.5,
+   "name": "The DIY Guy",
+   "subs": 816000
+  },
+  "UCx9n_lJpdNQjEvZdLWveDwg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 130400.0,
+   "name": "Maria Killam",
+   "subs": 116000
+  },
+  "UCRLSqWwID_a31hdViSpdo4g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 755,
+   "name": "Off The Grid Power",
+   "subs": 603
+  },
+  "UCo35Gw__xq7KUIVkUtJQs2w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1068,
+   "name": "TV Legends Then & Now",
+   "subs": 947
+  },
+  "UCC-fLhjmiIvfNOSuHelT36w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2252.5,
+   "name": "Master Restoration Studio",
+   "subs": 858
+  },
+  "UCDJX_FJB3bGF8Dq1gxQnv9g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 53525.5,
+   "name": "Welcome to the Woods",
+   "subs": 333000
+  },
+  "UCnorhjQR4zJkT7AVNhu395Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 372152.0,
+   "name": "Home RenoVision DIY",
+   "subs": 4370000
+  },
+  "UCkCCf3x7tn5bdR-bdl-wrWQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 27553,
+   "name": "DESIGN INSIDE FILM",
+   "subs": 85600
+  },
+  "UCKCEYGpAGhlZiNQ1DQnk10w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 12749,
+   "name": "Final Encore",
+   "subs": 7560
+  },
+  "UCoAu1Fbzf2M_7T1ePd6YBdw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 13420.0,
+   "name": "Stars Let Loose",
+   "subs": 2240
+  },
+  "UCSDjTXpjDQxxaQA4jzVZiXw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 12542,
+   "name": "Caleb Greer \u2014 Off-Grid Water & Power",
+   "subs": 44200
+  },
+  "UC6W2ZnGaZVf-zXSsI5aguJg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 327.5,
+   "name": "Japan Home Living",
+   "subs": 1330
+  },
+  "UC57XAjJ04TY8gNxOWf-Sy0Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9312.5,
+   "name": "5-Minute Crafts PLAY",
+   "subs": 19900000
+  },
+  "UCRKjjDhP3w2lnx3csu3G3aw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 40322.0,
+   "name": "DIYfferent",
+   "subs": 194000
+  },
+  "UCO-57beZq52D-SPnNknkFtQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9259,
+   "name": "Taro's House",
+   "subs": 7880
+  },
+  "UC9vUu4vlIlMC0dHQCTvQPbg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 122352,
+   "name": "The Money Guy Show",
+   "subs": 715000
+  },
+  "UCGgBQayTcVf-8pzpl_a4NOQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7534.5,
+   "name": "B&Q",
+   "subs": 346000
+  },
+  "UCQGemMDO87fNzEvmkW01NUA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 35766,
+   "name": "Rose Renovations",
+   "subs": 26000
+  },
+  "UCge8aqqB_Q2rOKcetxMLBnQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14088,
+   "name": "JasonDesignJournal",
+   "subs": 2000
+  },
+  "UCU_13vRWQbW7S-WAU80f7Bw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3706.5,
+   "name": "Chess Matrix ",
+   "subs": 2270
+  },
+  "UCwv95mu6JCIw6KH7YtEG-Sg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6982.0,
+   "name": "The Chess Explainers",
+   "subs": 2540
+  },
+  "UCZf_QalESu-2OWFy9M18pAg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4034,
+   "name": "RadChess",
+   "subs": 826
+  },
+  "UC1go1-kApDjX1zdT1VDh5mQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "MILC",
+   "subs": 938
+  },
+  "UC-2QjQkP5ugn8hHmSHT92vw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Chess Flash",
+   "subs": 64500
+  },
+  "UC95-Z7nlI6Q3QcRZ7ptoW_g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2420.0,
+   "name": "ChessFAXS",
+   "subs": 364
+  },
+  "UC3685MAK0AOG3W11_6YDrog": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 60252.5,
+   "name": "ChessMachine",
+   "subs": 2630
+  },
+  "UC63SrHo7Qfsb5VqY1SzEKZw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23715.5,
+   "name": "Daniel2k1Live",
+   "subs": 38400
+  },
+  "UC2j9C2vANDyX2WBzYZFHLxQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 34148.0,
+   "name": "Antiques Gallery",
+   "subs": 7140
+  },
+  "UCL93tdhyupYaocuOJ3vfBwA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 124680.0,
+   "name": "Gear Check 101",
+   "subs": 535000
+  },
+  "UC_Oa7Ph3v94om5OyxY1nPKg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 354020,
+   "name": "Paul Davids",
+   "subs": 3700000
+  },
+  "UCMV0XVrYtnVlbeGPEd4EEOw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23132.5,
+   "name": "Throwback Talent",
+   "subs": 585000
+  },
+  "UCk0FASI75F2G_Z2DMAyGwXg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6260,
+   "name": "3 minute guitar lessons",
+   "subs": 16600
+  },
+  "UCCs7z-EswjfPo66ZWmOFI5Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 112,
+   "name": "EarTone Studio",
+   "subs": 3080
+  },
+  "UCcZWFTNo1_LQSaKhqUcDuBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4139.5,
+   "name": "Ran Levi - Bass Pro",
+   "subs": 57900
+  },
+  "UCDHZaX6CK-Q8gxlPxhTCGvw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 195880,
+   "name": "hvp.",
+   "subs": 25400
+  },
+  "UCoxdIEOrloeN00-3KWR4ZnQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 81153,
+   "name": "Eric Haugen Guitar",
+   "subs": 336000
+  },
+  "UCydv99BAbqMr7ub5NEr5pyA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Wejam Improvisation",
+   "subs": 52900
+  },
+  "UC8Gcpk9qC725sjh7NzeWxpw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 33897.0,
+   "name": "Golf Galore",
+   "subs": 726
+  },
+  "UCJzQA6xEUNqEx7yQaJDtktQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Sweet Spot Golf",
+   "subs": 25700
+  },
+  "UCqnGgTN0ajGp0LaoKkyxAxA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 594869,
+   "name": "Jordan TV",
+   "subs": 453000
+  },
+  "UCyHlML_Z1iZyPxSDX1hO2Pw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Reuben Williams",
+   "subs": 120
+  },
+  "UCpz2eIOsaUIjOrrfhwteCDQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Instinct Footy",
+   "subs": 115000
+  },
+  "UCnKAPTRXS28Dqy56lmWTHFA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Anthony Carlier",
+   "subs": 2190
+  },
+  "UC-VQ9ouft81tY25ibPqD-gQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15180,
+   "name": "AD Football Training Videos",
+   "subs": 210000
+  },
+  "UCv3B8mT85KWIGi6_4SFqaJg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 472.5,
+   "name": "Dancena Football",
+   "subs": 480
+  },
+  "UCUgAobCL3Gc8dJHmMkuZPRQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Seed of Soccer",
+   "subs": 12
+  },
+  "UCN2fMqCuIarPw_LDpadtFFA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "LockINfut",
+   "subs": 55
+  },
+  "UCJ17FrrHNFPg3ThfCUACrpw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1219.5,
+   "name": "Houri Brothers | Football Skills",
+   "subs": 1650
+  },
+  "UC0wCNR9ekK-4RKbGU8o5GJQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 286,
+   "name": "Poor Football ",
+   "subs": 32
+  },
+  "UCQD2iW5LPoDvR_eYjENhrYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1045.5,
+   "name": "Master Ren's Dojo",
+   "subs": 1640
+  },
+  "UCbfaimxF5taUBUsihIy_fJg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4138.5,
+   "name": "Combat IQ",
+   "subs": 890
+  },
+  "UCdjbYcq9AzJKX0T0x8CsndQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 962,
+   "name": "Sean Nilson",
+   "subs": 1180
+  },
+  "UCu1HEwj6qyFog4Ehuta7nUg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 107,
+   "name": "Kasauli International Public School",
+   "subs": 11100
+  },
+  "UChgXDhJoSxjBSJyDhAgCIoA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1135.5,
+   "name": "Taizen",
+   "subs": 405
+  },
+  "UChVDJnxw6AVoNRpwHcAU67g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10922,
+   "name": "Budo Brothers",
+   "subs": 2130000
+  },
+  "UCtvnVHGRJA1wYMDcQvelQig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 40895,
+   "name": "ULTIMATE KARATE",
+   "subs": 341000
+  },
+  "UCLHCDXicB3EZzim33wKxfug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "shawn melanson",
+   "subs": 23800
+  },
+  "UCquMCMvM-5t4PR6Vx2CvnKQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15816.5,
+   "name": "Simple Man Martial Arts",
+   "subs": 36100
+  },
+  "UCMQzz_8SF4lIXbbitY8VLCw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6061.5,
+   "name": "Real Grappling Arena",
+   "subs": 139
+  },
+  "UCSwTUaLq6XxUPCE6s0O8Y0Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "AI SMACKDOWN",
+   "subs": 582
+  },
+  "UCg32t-lWHelteQdGzhhH5Uw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 857,
+   "name": "Budo Institut",
+   "subs": 2710
+  },
+  "UCiDCmEitFewcjeeSjCWPrYA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 33618.5,
+   "name": "Dose Uncovered",
+   "subs": 7530
+  },
+  "UCdJq3vazwiaV-wtTF0wAW0A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Dipendra Thapaliya, MD (Internal Medicine), MPH",
+   "subs": 18400
+  },
+  "UCeuo0qHCgFVejJRzrGmqO2Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 399,
+   "name": "Isn't that Interesting?",
+   "subs": 175
+  },
+  "UCZ59-5CjCIb9e2PxWs62Q6w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7425,
+   "name": "The Ancient Way",
+   "subs": 22600
+  },
+  "UC06P1knxpPxmagUKkUrc1Vw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 793,
+   "name": "Cutaway",
+   "subs": 505
+  },
+  "UCGcEE1Gs8tcdrzUNpv__Kpg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1865,
+   "name": "Riyalexperia ",
+   "subs": 435
+  },
+  "UCApL0DjgL7e1ZmvMM40A9Uw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 34696,
+   "name": "Dr James Gill",
+   "subs": 318000
+  },
+  "UC87bOC37Vqnj-1Xflx6Rlyg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5337.0,
+   "name": "Future Officers",
+   "subs": 2340
+  },
+  "UCbb-drMWGvYbQ2qDRjr6fTA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 212,
+   "name": "Future Medicos",
+   "subs": 113
+  },
+  "UCA3mnzeMQTOc379iGcuaHVA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "epicsniper4",
+   "subs": 370
+  },
+  "UCQaMlxE_Ufjq6xK8xyzjrrw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2900.5,
+   "name": "Digital Hunar",
+   "subs": 923
+  },
+  "UC-xy8qzEMCjq6deLzk4eJaQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23854,
+   "name": "Simplifying For You",
+   "subs": 4950
+  },
+  "UCAEj7NCzTaT_k-Kr1IqMoAA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2500,
+   "name": "Fosun",
+   "subs": 20700
+  },
+  "UC7fYHpyPGKU02b7HN62JnYg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 512,
+   "name": "Dr Vivek Lathwal",
+   "subs": 4720
+  },
+  "UCW3gielhPdRTPiZpgo_MmNw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 61.5,
+   "name": "The Knowledge Lab",
+   "subs": 34
+  },
+  "UCPxUHXbRC6I10C3ias8pPsQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "MK Medical Academy",
+   "subs": 11
+  },
+  "UCw17Kw0V1F19D1DHl--PVEw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 399,
+   "name": "Nurse Tanya | Healthy Aging Explained",
+   "subs": 1210
+  },
+  "UCtwje1DJKiCDobFEltFwFWw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 169,
+   "name": "WONK & ROLL",
+   "subs": 460
+  },
+  "UC_wggFrbO34kDeb_5LKJsJA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4073,
+   "name": "Ruth Calloway",
+   "subs": 3250
+  },
+  "UCkGKG2YWnpqpARK1EAtt8LQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Pulse Lab",
+   "subs": 459
+  },
+  "UCkDaHhR9uxdKJPzWEEIoePQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 202,
+   "name": "Vital Command",
+   "subs": 217
+  },
+  "UCrjKDv6mh5dMwHRjIR79iGw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 31499,
+   "name": "Nurse Magda | Certified Nephrology Nurse",
+   "subs": 152000
+  },
+  "UCVPBIXsK8XT5OcuE7WK662A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Senior Wellness Guide",
+   "subs": 1000
+  },
+  "UCL2qMNpJnYSZcgyaKb6T_Dw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 122,
+   "name": "Super Nurse",
+   "subs": 340
+  },
+  "UCtcfcJJYfLgdjFmFtxflAlg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The Natural Health Secrets",
+   "subs": 66
+  },
+  "UCC5uNiDHZr7a2eWrsp29rzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Jatindra Mohanty",
+   "subs": 0
+  },
+  "UC9OyPadpiXcVGOU4HzhAoUg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Sanativa:",
+   "subs": 147
+  },
+  "UCoYz97khNo-PByM_Zde3FKw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 79,
+   "name": "Your trusted nurse",
+   "subs": 3980
+  },
+  "UCuw9NV5o9JgwWAKjNbSmSzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 244.0,
+   "name": "Zane Jos",
+   "subs": 1450
+  },
+  "UCucyKPqaC9nqmZHinCJyt1Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2283.5,
+   "name": "over 50+",
+   "subs": 106000
+  },
+  "UCdg8YBcMJglHHJaTOpZb4lA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 316,
+   "name": "Nurse Michelle",
+   "subs": 1550
+  },
+  "UC5Jhph3Tg-b8xHgOWF_aEBQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 38.0,
+   "name": "VitalLore",
+   "subs": 158
+  },
+  "UCSDQN5h6nzJmY8DXHBAp-Vg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 66.5,
+   "name": "Secrets of heath",
+   "subs": 761
+  },
+  "UC0usV9CLP6YzlEwvu-B3_zA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Senior Health",
+   "subs": 2
+  },
+  "UCCqlaPU_qNFbadje6Z5yC8w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 292,
+   "name": "Nurse Rupy | Healthy & Independent After 60",
+   "subs": 1060
+  },
+  "UCBVji-vqCHriSnCEF6mGyYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 66,
+   "name": "Nature's Wellness Academy",
+   "subs": 174
+  },
+  "UCOT1CCTlvuP5DDFQTcgUPzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 975,
+   "name": "RN Ginni",
+   "subs": 954
+  },
+  "UCqC_dkHaONtmO--px1GhDKw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 401.0,
+   "name": "Gut Health Nurse | Certified Health & W Coach",
+   "subs": 1980
+  },
+  "UCYtQrH1EtkMxRNq4GsVx2JQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 337.5,
+   "name": "Vital Aging",
+   "subs": 800
+  },
+  "UC6-Yglc_VEZhMOWGDMNzrIw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 269.0,
+   "name": "Karen Carhart, RN - Unfiltered",
+   "subs": 642
+  },
+  "UC_Fa-0vi8_rrReWtYe4aXYg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Nursing wale",
+   "subs": 358
+  },
+  "UCnSg7AKhnTGnac-3zGdv5Qg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7014,
+   "name": "Doctor O'Donovan",
+   "subs": 632000
+  },
+  "UCSKwAPesbG9eQwjQDY2_EXQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 188,
+   "name": "Body Extremes",
+   "subs": 941
+  },
+  "UC5-1E33cPoow7jynh_TXkmQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7528,
+   "name": "Dermacouple",
+   "subs": 392
+  },
+  "UCVL-5ojv0oOB8XdkOjaQlwg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Sjogren\u2019s with Jody",
+   "subs": 674
+  },
+  "UCjht6AuelMejv4vmFGFKPvQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14558.0,
+   "name": "Dr Prashant Sharma | ConcisePsych",
+   "subs": 30500
+  },
+  "UChMBrpI3VJuvQaya4vJfS8g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Dr Nazrul Surgeon",
+   "subs": 150000
+  },
+  "UCw6uvS96nuF1g_s2nSzlGyA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1388.0,
+   "name": "Dr Shahrukh Ayaz-Dermatologist",
+   "subs": 326
+  },
+  "UCHl_wYkSExfUnD1W3QKrqEQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 612,
+   "name": "Health Talks with Mercy",
+   "subs": 199
+  },
+  "UCHMZv-58VM7uM_vzF4bVYHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5347,
+   "name": "Dr Sandeep Singh",
+   "subs": 154000
+  },
+  "UCIqXVqYH5cwdAqQ_mP7XHnQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 180,
+   "name": "KIMS Hospital",
+   "subs": 1230
+  },
+  "UC1U0E-lx66Hvl-FRpDWoQ_w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Word Of Doctor",
+   "subs": 14
+  },
+  "UCv4Wnct9tQkgqNyQdhEYY3Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3990.5,
+   "name": "PathoHub",
+   "subs": 21000
+  },
+  "UC1og_6xWWMabMuxZ-liEqaA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 395,
+   "name": "Crime Replays",
+   "subs": 410000
+  },
+  "UCvy_A-io293YmTLlW3X2IqA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Meditango",
+   "subs": 14
+  },
+  "UCPDLkahPZnZZBuXADlJYwsA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 26.5,
+   "name": "Neuroblast MD",
+   "subs": 68
+  },
+  "UCD0WKPcsAhffVGMRaF7ZUTw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 36,
+   "name": "Doctor Walser The Podcast",
+   "subs": 48
+  },
+  "UCdSV5DbhnE9bTehwz7nVNzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 108.0,
+   "name": "Nexus Context",
+   "subs": 175
+  },
+  "UCLI8M2ThW0lEzo0A1dcun9Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 52.5,
+   "name": "MLT",
+   "subs": 8
+  },
+  "UCyHcvnfBs9Vb1ab6UBWqJuA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 28,
+   "name": "Inside The Dose",
+   "subs": 10
+  },
+  "UCOiR5zMydEzQe7P2ojPbBDQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4.5,
+   "name": "Rayne Records",
+   "subs": 231
+  },
+  "UC_b8yuRupTn15Us4b0hoV-A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 50.5,
+   "name": "Madhu singh",
+   "subs": 237
+  },
+  "UCFGX88QVNeCQ9BILeglGvrg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18,
+   "name": "Pharmacology That Makes Sense",
+   "subs": 55
+  },
+  "UCp9tw9neB2zPwAcAxnBaIVg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Gossip Nerd",
+   "subs": 1
+  },
+  "UCaxakgBekdwaRb0ChyKLf_w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Zubair Veterinary Awareness ",
+   "subs": 23
+  },
+  "UC3eINriDsYS0UFA13bl3oTw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18,
+   "name": "Muhammad Zamin",
+   "subs": 5
+  },
+  "UCzCdWVjUCVH3rHMXrFMHr-g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3,
+   "name": "axon cure",
+   "subs": 18
+  },
+  "UCSD_asgAsnr8YcpmW4xrxXQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Rizal Akbar",
+   "subs": 3
+  },
+  "UCuIQEnwWXj9jB3ijyQiaKVA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15.5,
+   "name": "Om Vector Classes",
+   "subs": 7730
+  },
+  "UCRZ0alSeq6rmIqm_NTG7mbQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6,
+   "name": "knowledgewala",
+   "subs": 25
+  },
+  "UCF54g0nm5I39PPAbeL6FhGg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 70,
+   "name": "Dr. Fatima Larry | Med Risk Plainly",
+   "subs": 41
+  },
+  "UCnlXcdwZHxPpwvJmjyL14aQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "PHARMA LEARN",
+   "subs": 5
+  },
+  "UCQsCCk-ztXE_66fiwSljMPA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15.0,
+   "name": "Biomedical Science",
+   "subs": 2
+  },
+  "UCdYymUwhYu8E2ntBuxNLo-g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8,
+   "name": "Marker Medic",
+   "subs": 228
+  },
+  "UC1WjfLUtDTe5F3L06xfv2XA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 55.0,
+   "name": "Dr Margo | Biopharma Decoded",
+   "subs": 97
+  },
+  "UC8ySNREumHa2xr-PS8Q3zCw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Mr. Body Science",
+   "subs": 5
+  },
+  "UCtbgzDiM0-fQ4mryK9UnGMg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 24,
+   "name": "The Real Why",
+   "subs": 18
+  },
+  "UCnYZeeq2ftI5vLIDhD5X56Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 16,
+   "name": "ICEDOC | Prof. Ahmed Elzawawy",
+   "subs": 149
+  },
+  "UCQlLMBx6KC3r8uJ06C6eQiQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Dr. Adam Howard",
+   "subs": 1830
+  },
+  "UCzkT3F-5FgqzfLsP16730fA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Dr. James Parker",
+   "subs": 0
+  },
+  "UCyQ8mCbV9oxXt2pKuqkRN4A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Free Audiobook",
+   "subs": 40
+  },
+  "UCWpr9-F5kWVNMeSbw-0QPzA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4,
+   "name": "Easy Peely",
+   "subs": 2
+  },
+  "UCazL9K0jR1Wo0-gjruMXPOQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 28268,
+   "name": "Field Manual",
+   "subs": 13700
+  },
+  "UCMxPKBk_494DHVWEl9iVzjA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5661,
+   "name": "The 2-Minute Novelist",
+   "subs": 32700
+  },
+  "UCAiQRTOgacnSwBptddKbtRQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6076,
+   "name": "Psychiatry By Dr Ali Mufti",
+   "subs": 49700
+  },
+  "UCCV9RJtuImwVsRukC8AqKEQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19981,
+   "name": "Therapy for Gay Men",
+   "subs": 46600
+  },
+  "UCy7NJBPAEslhIkyo1a7e-fQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11023.0,
+   "name": "Psychology Delhi | OCD TREATMENT",
+   "subs": 45900
+  },
+  "UCpCTcOKvgwSFe1KS9XGXBEA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Anatommy",
+   "subs": 30
+  },
+  "UCmdugCMpC7BawYGwkRs5drQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5213.0,
+   "name": "PhiloNautica ",
+   "subs": 115000
+  },
+  "UC2J9f0JJcqvb74Z0cwTU4wA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2147,
+   "name": "Brainward ",
+   "subs": 1360
+  },
+  "UCceP-FlvYyqqFdiCOgjKsNQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 758.0,
+   "name": "The Anxiety Reset with Dr. Air",
+   "subs": 3170
+  },
+  "UClGCn2FbcgIu-9t2AB5bLRw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 368.5,
+   "name": "That's Nikki",
+   "subs": 450
+  },
+  "UCGW2uNsBnLQkUTBTODR4UkQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23,
+   "name": "Sacred Life Connections Health & Wellness",
+   "subs": 242
+  },
+  "UCRY41fHzd10ovNUBMRIlojg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 117.5,
+   "name": "Mind Explained",
+   "subs": 1160
+  },
+  "UCuZs1PPYAxlEjP6j5vCPHoA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 576.5,
+   "name": "Achiever's Hive",
+   "subs": 48100
+  },
+  "UCGwacJUhmcrUVyjVTps1nZw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 278,
+   "name": "Recovery.com",
+   "subs": 28300
+  },
+  "UCX0kx7B-gxRKzRtDXsIFw-g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 358.0,
+   "name": "Lowkey Psychologist",
+   "subs": 1730
+  },
+  "UC_S-28Qhlv_qKhPGsUpav7Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1008,
+   "name": "work and wander",
+   "subs": 3360
+  },
+  "UCP3zsPEh7JPnpsHoZWEtG5A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 40,
+   "name": "ADHD Focus Hub",
+   "subs": 46
+  },
+  "UCJGyuU8krRiW_xStCx538Tg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7251,
+   "name": "Liberty Evaluations: VA Mental Health Claims ",
+   "subs": 3140
+  },
+  "UCbXMoF3-74hj2lhLCIp3C-A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4090.0,
+   "name": "Understood",
+   "subs": 307000
+  },
+  "UC_bT5xa5AkoD9ktagjVc8wg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 76.5,
+   "name": "Quiet Brain | ADHD Explained",
+   "subs": 64
+  },
+  "UC3h74Z570tgFHh02wvbF7JQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 321.0,
+   "name": "JERADAYAH",
+   "subs": 453
+  },
+  "UCZFT8hvjQduMxPzyXXkZG9w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 481,
+   "name": "Sextant Chronicles",
+   "subs": 30
+  },
+  "UCUy8Mcxqu1SzUmFnoCaju5Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The Psychiatry Duo",
+   "subs": 1120
+  },
+  "UCp0u3Kym1-D0DxJIxRry34g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 35.5,
+   "name": "stickopedia ",
+   "subs": 29
+  },
+  "UCi8SPATcK4JluxJ3IUAXU1w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Nurse Dukz",
+   "subs": 32
+  },
+  "UC4XF_cfJi38r4Cy0J4Asq6Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 328,
+   "name": "Cognitive Sketch",
+   "subs": 1300
+  },
+  "UC2L97z7c4qeII00CQ-dVudw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1947,
+   "name": "Terry Stone Connection Clips",
+   "subs": 2290
+  },
+  "UCsPkgw9Kb1sD9oif4V7n2-A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 89,
+   "name": "EduCare C.C",
+   "subs": 146
+  },
+  "UCnXPeapT0YdcuLy-G8HZBvA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 63.0,
+   "name": "SimpExplainer",
+   "subs": 13
+  },
+  "UCwlwmkRtHkOI-WaqCQY9tZw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 41,
+   "name": "Child Mental Health for Pediatric Clinicians",
+   "subs": 36
+  },
+  "UC7ONAV_p1x3gRWfLYm3zhSQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23,
+   "name": "Human Origins",
+   "subs": 0
+  },
+  "UC_xc8RsQx0zoHhu0tytreyw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 52,
+   "name": "Controversial psychologist ",
+   "subs": 22
+  },
+  "UC9Z6YnmCkUGKIE6DJcz-p7Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 249.5,
+   "name": "The Yellow Mindset ",
+   "subs": 62
+  },
+  "UCXgg38KdlZy_KDFOkM5PV-Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 212.0,
+   "name": "ADDvantage Hypnotherapy",
+   "subs": 1430
+  },
+  "UCt0bksX4DW-4Xn0kQMPks3w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 151.0,
+   "name": "Past with Stick",
+   "subs": 9
+  },
+  "UCC_A4lxuCmlLieLlqwd8Xrw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 31,
+   "name": "Affective Care",
+   "subs": 48
+  },
+  "UC3Uzi-m0sE8HaMY4UxDFExg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18,
+   "name": "Professor Insight",
+   "subs": 1
+  },
+  "UCUFksRwda947tA7KrZ4Kwuw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2,
+   "name": "Ned's Head",
+   "subs": 7
+  },
+  "UCHJY4xsR9aHPCz8113PV05Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Owl Zone",
+   "subs": 1
+  },
+  "UCTDN8Pfsy6-54GVjAD8xLzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The Random Professor",
+   "subs": 1
+  },
+  "UCumw9Wxph2KEgzSR5T6SOwA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 234,
+   "name": "medimadeeasy",
+   "subs": 1690
+  },
+  "UC_pYF6os0zCVtJRhrPYr9Mw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 17,
+   "name": "MindShift Psychology",
+   "subs": 36
+  },
+  "UCFczvRjnXJY0c-L1FVw95gw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 25,
+   "name": "Evolve Psychology Services",
+   "subs": 29
+  },
+  "UCGvzQc2QdO7oItRQCC-YZqQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 67.0,
+   "name": "WISTIPS",
+   "subs": 12400
+  },
+  "UCg7efK_U4vpDKc-bd9hNTJw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 61,
+   "name": "The Psychology Punk",
+   "subs": 407
+  },
+  "UCyPU6eiSIjBDG8yLbRQtCOQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 70.0,
+   "name": "Magically Different",
+   "subs": 160
+  },
+  "UCOC6H91cWy4O8SWfgy5yAOg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Humanly Explained",
+   "subs": 0
+  },
+  "UCqFnjcSKcRxbCJO495EstIg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 32,
+   "name": "NeuroHub Connect",
+   "subs": 967
+  },
+  "UCim1QIttOeiGxPs__eRreDA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 38,
+   "name": "Neurotoon",
+   "subs": 1
+  },
+  "UCc9pqH5mHhhjAMcEP9lmjww": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Whys Explained",
+   "subs": 4
+  },
+  "UCWUi7Ci8zQO4o2ZNQeg-w4w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 21.5,
+   "name": "Mind Overloaded ",
+   "subs": 113
+  },
+  "UCU6Hk1vN7vrymXacUTZyrqw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 48,
+   "name": "3-Minute Explanation",
+   "subs": 7940
+  },
+  "UCV7pNUvsksZxXKJK_kxi7Ww": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 94.0,
+   "name": "Ms. Laker | ADHD & Behavior",
+   "subs": 978
+  },
+  "UCYD_-2jbMxu0Lp65IlcGf5w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 191,
+   "name": "High Performance Longevity",
+   "subs": 7170
+  },
+  "UCz2iUx-Imr6HgDC3zAFpjOw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 125025,
+   "name": "David Bennett",
+   "subs": 1330000
+  },
+  "UCDXAykwfYd5H0_ytED8aNDg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 94945.0,
+   "name": "Grace Oasis",
+   "subs": 847000
+  },
+  "UCRcFnBzaAYDpS_5GWx9HRww": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3983,
+   "name": "Psychology for ALL",
+   "subs": 86800
+  },
+  "UC03qjD4JtiHJumhGsomgVag": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 56.0,
+   "name": "Old as Fire",
+   "subs": 39
+  },
+  "UCLyhhWQ2OOYd-d8BQ2QQIcA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10543.5,
+   "name": "Bioavailable",
+   "subs": 7870
+  },
+  "UCXNjRL3M3j7hJFz-CaYrJdg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Simply Drawn",
+   "subs": 88
+  },
+  "UCoRJfFzKQ5Gmtnfr592WxHA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 77.5,
+   "name": "Swagata.G",
+   "subs": 355
+  },
+  "UComa8YVHh6vdX3rB6CY1ZPg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1719.5,
+   "name": "StressedMedStudent",
+   "subs": 875
+  },
+  "UCIEfe5tVl1ORA8gdK_kFDgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 324.0,
+   "name": "Dr. Muhammad Tahsin Akhtar",
+   "subs": 1210
+  },
+  "UCzw8Y3UZ_CXesD45QDA6TmA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 170.0,
+   "name": "Calming Experiences",
+   "subs": 92
+  },
+  "UC4-mw95s_hTZjz-VKezfoag": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 179,
+   "name": "Alka Medical Education",
+   "subs": 3480
+  },
+  "UCRbS5oeG_aFF9WimBl7WPJA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 353.5,
+   "name": "My People Patterns",
+   "subs": 15100
+  },
+  "UC2nQ6tcx_DRtluGZtYw0thg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 78,
+   "name": "Mann Sakshi",
+   "subs": 75
+  },
+  "UChtu4uusgFGL6lDH-C_KtIw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 96.0,
+   "name": "Protea Life",
+   "subs": 322
+  },
+  "UCNUdfAXXuF0PGmxHrXyVMXw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 71,
+   "name": "Explain Lab ",
+   "subs": 12
+  },
+  "UCKRLtqVIIul37WkceAD8rig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 34,
+   "name": "Neuro Close-up",
+   "subs": 23
+  },
+  "UC_MyoxqxChRLnSQWLzoh1vw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Exercise Anxiety Explained",
+   "subs": 7
+  },
+  "UC_ROSlFtvK9bLGhXQunJvNA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 53,
+   "name": "Healing Wolf Coaching",
+   "subs": 706
+  },
+  "UCpXPgy4znm2Pi09kLjkbzjQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 32.5,
+   "name": "Digital world143",
+   "subs": 4400
+  },
+  "UCG2CL6EUjG8TVT1Tpl9nJdg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 235162589.5,
+   "name": "Ms Rachel - Toddler Learning Videos",
+   "subs": 22300000
+  },
+  "UCHnyfMqiRRG1u-2MsSQLbXA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8123760.5,
+   "name": "Veritasium",
+   "subs": 21500000
+  },
+  "UCVYT07F9VnGj-HK9VF_9w2g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 138773,
+   "name": "KARNFOEI",
+   "subs": 932000
+  },
+  "UClt01z1wHHT7c5lKcU8pxRQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2405532,
+   "name": "hbomberguy",
+   "subs": 1920000
+  },
+  "UCtoKGjdpzrXCI_3-WSAs_ng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5544143,
+   "name": "Geo Ong",
+   "subs": 8990000
+  },
+  "UCpYye8D5fFMUPf9nSfgd4bA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1173966.5,
+   "name": "BabyBus - Preschool Songs & Learning Cartoons",
+   "subs": 44200000
+  },
+  "UCVo63lbKHjC04KqYhwSZ_Pg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2179096,
+   "name": "Defunctland",
+   "subs": 2230000
+  },
+  "UCx8Thl4BbkOwslTGXzPJx0A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 583259.5,
+   "name": "Captain Steeeve",
+   "subs": 1340000
+  },
+  "UCoookXUzPciGrEZEXmh4Jjg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 881901,
+   "name": "Sesame Street",
+   "subs": 30600000
+  },
+  "UCY8SLLJjWpS4sx1dEqECaIw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5028593,
+   "name": "Tyler Oliveira",
+   "subs": 9820000
+  },
+  "UCLe_q9axMaeTbjN0hy1Z9xA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Caleb Hammer",
+   "subs": 4270000
+  },
+  "UCfyeD5oIusvXvYboWavzybQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 158,
+   "name": "Dr Mo Dentist",
+   "subs": 6920
+  },
+  "UC50uCdUubc04xXZz7bqv5ng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 218863.5,
+   "name": "Investigation",
+   "subs": 5470000
+  },
+  "UCPlwvN0w4qFSP1FllALB92w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 778957.5,
+   "name": "Numberblocks",
+   "subs": 15800000
+  },
+  "UCBeZYVlqOeSSlrBSXl4aTig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1013333,
+   "name": "Pilot Debrief",
+   "subs": 1120000
+  },
+  "UCx5Q6iW9esj4HUOfrD8u32A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Lorong Sebelas",
+   "subs": 286000
+  },
+  "UCW8Oog9pSV5i4pC4aEB50dw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 283841,
+   "name": "Police Watch ",
+   "subs": 842000
+  },
+  "UCsaGKqPZnGp_7N80hcHySGQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1281476.5,
+   "name": "Tasting History with Max Miller",
+   "subs": 4550000
+  },
+  "UClnRIMiqpGha91ld0Zs4mwg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 39581,
+   "name": "World Gold Council",
+   "subs": 562000
+  },
+  "UC0QHWhjbe5fGJEPz3sVb6nw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2043139,
+   "name": "Doctor Mike",
+   "subs": 15200000
+  },
+  "UCydX8ueOwv5_bvd7Uj0HBHw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1042434.5,
+   "name": "David Hartley",
+   "subs": 337000
+  },
+  "UCzzOKT1SkE7qdycJvPCR3Gg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1612845,
+   "name": "Mia Maples",
+   "subs": 4850000
+  },
+  "UCAM2fyCjEdROyELretVTiiw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4646045.0,
+   "name": "HopeScope",
+   "subs": 9180000
+  },
+  "UCuaXUB4_nzi4MW86GkAuOYg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 20542.5,
+   "name": "Slick Slime Sam World",
+   "subs": 957000
+  },
+  "UCtVDQNGBmS8DTP5fPzM_GmQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2977652.5,
+   "name": "Poorna - The nature girl",
+   "subs": 1940000
+  },
+  "UC9ldJzDyA_k1uDqKD6saAjA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 85549,
+   "name": "ChupiChapa",
+   "subs": 1960000
+  },
+  "UCsxpEPfEgqyXC6jaFKQSKVQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2518386.0,
+   "name": "Wicked Makers",
+   "subs": 2310000
+  },
+  "UCzo3jVzn-Z9LrFVwAE7iDbw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1578751,
+   "name": "Pop The Balloon",
+   "subs": 1710000
+  },
+  "UCygVqyCKdETSropEKKlTXgA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 965848,
+   "name": "The professional idiots ",
+   "subs": 888000
+  },
+  "UC4tAgeVdaNB5vD_mBoxg50w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1151860,
+   "name": "Allrecipes",
+   "subs": 3670000
+  },
+  "UCfyehHM_eo4g5JUyWmms2LA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 615797,
+   "name": "Sorted Food",
+   "subs": 3020000
+  },
+  "UC_35hRJlT4PEmvFCcU6l_3Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1020569.5,
+   "name": "Patrick Zeinali",
+   "subs": 9660000
+  },
+  "UCF3jMqkgvFRb6KBbSfsFFtQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2080612,
+   "name": "FutureCanoe",
+   "subs": 4910000
+  },
+  "UC073quTeFarhKNe8ZuC6Qig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2838392,
+   "name": "Drew Builds Stuff",
+   "subs": 2000000
+  },
+  "UCmRY4NSGK52lP_Lz11CjdYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1995590.5,
+   "name": "Vy Qwaint",
+   "subs": 13100000
+  },
+  "UCD80T1s2Za4K682CQDGwEKQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Wristwatch Revival",
+   "subs": 1250000
+  },
+  "UCbtEd1MuY6gd2RpdWqkzXFw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1381228,
+   "name": "Morley Kert",
+   "subs": 1160000
+  },
+  "UC0sRl2S63hoAbceXOakJ9UA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 512368.5,
+   "name": "Marmota Works",
+   "subs": 254000
+  },
+  "UCY1kMZp36IQSyNx_9h4mpCg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 35468920.5,
+   "name": "Mark Rober",
+   "subs": 89200000
+  },
+  "UCHuiy8bXnmK5nisYHUd1J5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10976,
+   "name": "NVIDIA",
+   "subs": 2280000
+  },
+  "UC4Tklxku1yPcRIH0VVCKoeA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2095698,
+   "name": "Quantum Makers",
+   "subs": 19400000
+  },
+  "UCKNUWo6C5EeV6zlwfb9aL0A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1480610.0,
+   "name": "Mitti De Baway Fan",
+   "subs": 28100
+  },
+  "UC1D3yD4wlPMico0dss264XA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5696083,
+   "name": "NileBlue",
+   "subs": 3700000
+  },
+  "UCKOvOaJv4GK-oDqx-sj7VVg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5673882.0,
+   "name": "Chubbyemu",
+   "subs": 4210000
+  },
+  "UCT-VzthVAM_4ohDdKa-BbXA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8290,
+   "name": "Google Research",
+   "subs": 537000
+  },
+  "UCtI0Hodo5o5dUb67FeUjDeA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 295437,
+   "name": "SpaceX",
+   "subs": 7080000
+  },
+  "UCqoAEDirJPjEUFcF2FklnBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 792302,
+   "name": "StarTalk",
+   "subs": 6090000
+  },
+  "UCG7J20LhUeLl6y_Emi7OJrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 874111.0,
+   "name": "The Studio",
+   "subs": 1200000
+  },
+  "UCfsBLXEWNtr26TM2LLpKbGQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 687,
+   "name": "DHL",
+   "subs": 139000
+  },
+  "UCT6AJiTYspOILBK3hMWEq2g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 654154,
+   "name": "Switch and Click",
+   "subs": 1540000
+  },
+  "UCSUu1lih2RifWkKtDOJdsBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 150047.5,
+   "name": "NASASpaceflight",
+   "subs": 1570000
+  },
+  "UCThg2IH7bNbIQF0hmXA9ECw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 575971.5,
+   "name": "The Rest Is Science",
+   "subs": 856000
+  },
+  "UC6uKrU_WqJ1R2HMTY3LIx5Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 596123,
+   "name": "Everyday Astronaut",
+   "subs": 2010000
+  },
+  "UCLA_DiR1FfKNvjuUpBHmylQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 130688.0,
+   "name": "NASA",
+   "subs": 15200000
+  },
+  "UCPCw5ycqW0fme1BdvNqOxbw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1364179,
+   "name": "ProjectAir",
+   "subs": 948000
+  },
+  "UCMyOj6fhvKFMjxUCp3b_3gA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 79691874.0,
+   "name": "Nick DiGiovanni",
+   "subs": 49800000
+  },
+  "UCR663pmUEI0fZuwof_UIY-g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1625494,
+   "name": "Faraway Village ",
+   "subs": 2230000
+  },
+  "UCGq-a57w-aPwyi3pW7XLiHw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6708780,
+   "name": "The Diary Of A CEO",
+   "subs": 22600000
+  },
+  "UC523GIiSr5L48lBSTB1nubg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Chef Nick",
+   "subs": 2420000
+  },
+  "UCRPNk3TA5cbyB-8hvNgsP5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5322625,
+   "name": "Nick Kratka",
+   "subs": 7080000
+  },
+  "UC-AQKm7HUNMmxjdS371MSwg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2632818,
+   "name": "Channel 5 with Andrew Callaghan",
+   "subs": 3810000
+  },
+  "UC39p6707suIKTZiw0BTGapw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2820453.0,
+   "name": "Viy Cortez",
+   "subs": 7540000
+  },
+  "UCkAmFYllx331zGshdN4xPng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 112623,
+   "name": "James Hype",
+   "subs": 1330000
+  },
+  "UC24uDUgbnwJJM-ORaUkc5rw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 166477.0,
+   "name": "Like Nastya GB",
+   "subs": 5630000
+  },
+  "UCR_J_SntqJh5eXw66d5hJxA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5028817.5,
+   "name": "Matthew Beem",
+   "subs": 8190000
+  },
+  "UChFnGuCZ_Fb4DhbxRm9N9UQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1254262.0,
+   "name": "Oprah",
+   "subs": 1220000
+  },
+  "UCzwCEE_PchiBULMnAJqhGVg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1534550.0,
+   "name": "Raj Shamani",
+   "subs": 23700000
+  },
+  "UCzHJie29XpO_3IPH5Z5fJMA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 199169.0,
+   "name": "Ryan Mitchell",
+   "subs": 427000
+  },
+  "UCBNnILlexKYtJu-EGUvq_iA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3899858.0,
+   "name": "CboysTV",
+   "subs": 5700000
+  },
+  "UCSi29mBuy9pMGCT4IGi3zng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1761071.5,
+   "name": "s0ngbird",
+   "subs": 34400
+  },
+  "UC9K44RtwiROAwCpALm1wdyQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "NDL",
+   "subs": 4760000
+  },
+  "UCXwRVaezcdFPEMaXo9HnsFA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Havells - Making A Difference",
+   "subs": 13200
+  },
+  "UCc9CjaAjsMMvaSghZB7-Kog": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7823232,
+   "name": "BeardMeatsFood",
+   "subs": 6990000
+  },
+  "UCIQOK50zU3nQwHolIWKZouQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2689,
+   "name": "Olushola Olaleye",
+   "subs": 111000
+  },
+  "UCPR4DV8qMQVs_YBa-CQZQBQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Jake Van Clief",
+   "subs": 90400
+  },
+  "UCPjNBjflYl0-HQtUvOx0Ibw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 117562,
+   "name": "Greg Isenberg",
+   "subs": 758000
+  },
+  "UC9aRTgvFLqnK1S0RsWZzlMw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 204402.0,
+   "name": "Modustrial Maker",
+   "subs": 995000
+  },
+  "UCEB0omNuuNeSei7V8grHZQg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1070.0,
+   "name": "Urban Hero Drama",
+   "subs": 2990
+  },
+  "UCNaywEPdUxdN6NoINP1yHGg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7850.0,
+   "name": "Dela DOCUMENTARY ",
+   "subs": 106000
+  },
+  "UCLW0LitA8JoZz5b6mHVquSQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 37563.0,
+   "name": "Rise 'n Shine",
+   "subs": 23800
+  },
+  "UCxqXTxb9-R-cALthYnvQkHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 26395,
+   "name": "VOICES OF AFRICA NETWORK",
+   "subs": 12600
+  },
+  "UC5yPAZeeHsxYPdK3tXErvng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Tan Gera, CFA",
+   "subs": 940
+  },
+  "UCkPxKlI1-Q0JAD7haQ5dWlw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 284.0,
+   "name": "Laila Taylor",
+   "subs": 1060
+  },
+  "UCLB2elyHgxdWZay0zYc9jNA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5643,
+   "name": "Mike Andes ",
+   "subs": 249000
+  },
+  "UCQ_64SJg8abzyH1Sd957BBQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3440.0,
+   "name": "Heartwoven Stories",
+   "subs": 391
+  },
+  "UC1lUdmP7dkO0jFQlksLkutQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 155,
+   "name": "Pursuit of The Impossible",
+   "subs": 174
+  },
+  "UCOBDMXfc0ef-4x92DrUmwVw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14340,
+   "name": "Shahid Khan Vlogs",
+   "subs": 12600
+  },
+  "UCtxx4QumVFZPpwrCWbr-F6Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5465,
+   "name": "Cindy's Got Systems",
+   "subs": 20200
+  },
+  "UCLzlaJ5hroCRzxb6WtGaH6Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Leading Through AI",
+   "subs": 75
+  },
+  "UCD-mPjd8cN3qjoxcE-_Fr5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5719.5,
+   "name": "Printify",
+   "subs": 148000
+  },
+  "UCvL0RsEYFEaqE1_IpHooO_A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6665,
+   "name": "Laser Lady",
+   "subs": 20600
+  },
+  "UC-IpHsh7H-fjGxCAgw-3q4Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 377,
+   "name": "Meteor-Drama",
+   "subs": 6250
+  },
+  "UC3Iu1_EjFCzUSUjAObvgV9Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Shannon Jean",
+   "subs": 26900
+  },
+  "UCRkq2nYIDSrCJYv4M5MlMaA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6147.5,
+   "name": "Karma Never Lies",
+   "subs": 2230
+  },
+  "UCqSORwRYdy70EAiFl4yss0w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 617,
+   "name": "Callum Mills",
+   "subs": 669
+  },
+  "UCVaQfAPPHqD8vV_ywkaYXMQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 458.0,
+   "name": "Zach Pasquariello",
+   "subs": 54800
+  },
+  "UCysc2O8eI6dFvFHvq6hwLMg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 623.0,
+   "name": "LearnWire",
+   "subs": 21300
+  },
+  "UCOO1TZAt31RGwz19HlwMOsA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 560.0,
+   "name": "AITA Story Confessions",
+   "subs": 160
+  },
+  "UCD-gLAuBxZJx5uhsALfHeZA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2048,
+   "name": "Studio ROSADO",
+   "subs": 22300
+  },
+  "UCewRzQI7urWSfHpqVQe3O0Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2540,
+   "name": "Komal Bhojani ",
+   "subs": 25600
+  },
+  "UCTodQrSQTcn4zZgWyuMz4ag": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2636.5,
+   "name": "Adora Stories",
+   "subs": 1600
+  },
+  "UCPUhgWbzb94b7S1G7CVFTbQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "eccomerce by deep",
+   "subs": 22
+  },
+  "UCCWndUzziarMjA4pDG1ps2A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1491,
+   "name": "Mirko von Hein",
+   "subs": 11100
+  },
+  "UCNRTFMv9Dvrbb1LvFmyvvXQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2894,
+   "name": "Michelle Expert",
+   "subs": 60300
+  },
+  "UC0LoleQI1DJf93JEcwpW8LA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8336.0,
+   "name": "Betrayal Unfolded",
+   "subs": 7790
+  },
+  "UCxgAuX3XZROujMmGphN_scA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2181318.5,
+   "name": "Mark Tilbury",
+   "subs": 9600000
+  },
+  "UCymSgemTjY0LHy1HlXzHFkQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 99527,
+   "name": "HappyShortTvNO1",
+   "subs": 204000
+  },
+  "UCKqyGaXZea1KSZRThdZ6n9Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Shashank Singh Unfiltered",
+   "subs": 160000
+  },
+  "UC3PyxGKt94kLzVqkkjEgRFw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 110130.5,
+   "name": "Scott Carney",
+   "subs": 282000
+  },
+  "UCJ6Uk-Ns7mcsQDI4dRjY7AQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 443520,
+   "name": "TEAM REFURB",
+   "subs": 176000
+  },
+  "UC7aj-nrff4drYx9gTTX_UVw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11705,
+   "name": "Kevin Lee",
+   "subs": 7410
+  },
+  "UCg6TgtnmY8cYMQ4rx8EtWWA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 165076,
+   "name": "Akash Panwar",
+   "subs": 194000
+  },
+  "UCcKAlY8UdxlIFRJ_gdjY4lQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 265051.5,
+   "name": "JW Radford",
+   "subs": 53200
+  },
+  "UCYLnj03oXNpv2pKmKpJdxCQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3538,
+   "name": "The Modern Yeoman",
+   "subs": 18000
+  },
+  "UC6MD-MA8eEEuR-hjZS6P-Bg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 41504,
+   "name": "Thom J. D\u00e9filet \u2013 Halal Business",
+   "subs": 267000
+  },
+  "UC7rZQb6nXdNfyRrdsWxM99A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 86267,
+   "name": "Paritosh Anand: Raw & Unfiltered",
+   "subs": 133000
+  },
+  "UChFahjDeMBV67DSXiF5pwBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 217772,
+   "name": "UpFlip",
+   "subs": 1790000
+  },
+  "UCD3vQ2YqC_sxUJ2OikLYjGQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 137034,
+   "name": "Nishkarsh Sharma",
+   "subs": 1060000
+  },
+  "UCuvjQYKukKjVyhSVxQibgOw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 203165,
+   "name": "The Calum Johnson Show",
+   "subs": 355000
+  },
+  "UCvKFYMql0bZR4KIDbCf7Deg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 126373.0,
+   "name": "Pratibha Soni ",
+   "subs": 229000
+  },
+  "UChg7IRnEWVczf_H0WAtY_Yw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "SmarterUmedia",
+   "subs": 482000
+  },
+  "UCAol8sIDgph1sQ7TEXXOtuA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10218.0,
+   "name": "Alex M H Smith",
+   "subs": 22400
+  },
+  "UCgAIMaxMTX3aK4BJ94XZ7vA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 24895,
+   "name": "Growing Consultancies",
+   "subs": 59300
+  },
+  "UClIPECLssIGgudYlDVu4wWw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4144,
+   "name": "The Rockefeller Code",
+   "subs": 2730
+  },
+  "UCbcaHVPZQ0UlelcT5WXiLUg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4959,
+   "name": "Nate Littlewood",
+   "subs": 1560
+  },
+  "UCVneetxSKb5lwa2_6c-qO8Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 36757,
+   "name": "Ryan Daniel Moran",
+   "subs": 196000
+  },
+  "UClDwq0Gnzf8hF39rbDjo4Ig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1015.5,
+   "name": "The Business Game ",
+   "subs": 202000
+  },
+  "UChvPovIarUeUsDOJwCBjMAQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 65813.5,
+   "name": "The AI Space Podcast | AI Playbook for Founders",
+   "subs": 30000
+  },
+  "UCJ4cpNyNfrXDmCeOZbtKgaQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6184,
+   "name": "A Squiz on Small Biz",
+   "subs": 1210
+  },
+  "UCmdNBpQCjUwrG8is3p1T8tw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6331.5,
+   "name": "Kepler Trust Intelligence",
+   "subs": 913
+  },
+  "UCxqTCZz74oJBrEoMOqBK3bw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4627.0,
+   "name": "UK Investor Magazine",
+   "subs": 709
+  },
+  "UCUwisV0jiWpXOa-BfGvdogg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 267,
+   "name": "Flat Top Accounting Solutions",
+   "subs": 1430
+  },
+  "UCxh7t_htML1apQvxYklasCw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19609.5,
+   "name": "Prema Govindaraju",
+   "subs": 6960
+  },
+  "UCY1fydUXZoUgrhYZcYr1MSQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1646.5,
+   "name": "Link Thru Social",
+   "subs": 1000
+  },
+  "UCqRUx2u1f2ryIS8wnQl7gZQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7685.0,
+   "name": "The Money & Finance POV",
+   "subs": 1160
+  },
+  "UCyphwr1FHVGRa7G4_Z1wyjw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2880.5,
+   "name": "AI Basics ",
+   "subs": 71500
+  },
+  "UCXvhONCixbnwbFhZg2dY6Kg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1252.0,
+   "name": "Franchise Unfiltered",
+   "subs": 5450
+  },
+  "UCLbAOauU7ldEfjKANeRH8yw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 415.0,
+   "name": "Lamar Tyler",
+   "subs": 116000
+  },
+  "UCADWVQq18QvMzEar15CY4wA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3482,
+   "name": "Krafted by Koko",
+   "subs": 4210
+  },
+  "UCRX-8MCNvhzPMejv4oi_FRA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 538,
+   "name": "Cherokee Nation",
+   "subs": 58400
+  },
+  "UCx96GiJ3qYw2sHccPp5dY_g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1023.0,
+   "name": "Wix",
+   "subs": 217000
+  },
+  "UC1eXhwPh_lqu_V0pKxYNuyQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 611.5,
+   "name": "SMARTT North East Ltd",
+   "subs": 10100
+  },
+  "UChtTXipsV0WNR_KX_Y4LxRg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2876,
+   "name": "CDR RAGHU SIR ",
+   "subs": 5920
+  },
+  "UCGqU1mHqpKgSSRwAGfNIL8g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1685,
+   "name": "Timeless Style Vintage",
+   "subs": 6940
+  },
+  "UCzJO8SOXSqF-z3q3Q-HyVsw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 27,
+   "name": "David Nipps",
+   "subs": 2380
+  },
+  "UCDkBwyRKqS-XJbRWmy6DBpA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6316,
+   "name": "English Achieve",
+   "subs": 111000
+  },
+  "UCk2U-Oqn7RXf-ydPqfSxG5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 431961,
+   "name": "Mel Robbins",
+   "subs": 6620000
+  },
+  "UCPGDWZkkfLpsoM2uqZXHLjw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 44888.0,
+   "name": "Arjuna Business School",
+   "subs": 7720
+  },
+  "UCGreKrbw2_LNdHbK4o-bnjw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6349.5,
+   "name": "Ndindi Nyoro Today ",
+   "subs": 21400
+  },
+  "UCY55VHsy1umgvR35gl5bmUw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2544.0,
+   "name": "Robinhood",
+   "subs": 84900
+  },
+  "UCKmkpoEqg1sOMGEiIysP8Tw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 50569,
+   "name": "Evan Carmichael",
+   "subs": 4700000
+  },
+  "UCHDA-Oh-UCPAclqCscPY7Ew": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5787,
+   "name": "Onwards! with Des Hague",
+   "subs": 558
+  },
+  "UCJ7wOVXUjCgf2a7-dlLS5Ow": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Suraj Nangia",
+   "subs": 202000
+  },
+  "UCQbvjRkGCpWKhEZOTQIkn1Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6317.5,
+   "name": "ThinkRight me",
+   "subs": 135000
+  },
+  "UC8O9l2K_Riq1ZFsNnPahj5A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 31743,
+   "name": "Rhythm And VibesSA",
+   "subs": 14300
+  },
+  "UCkVELGwimPhUqqvFEiqWjrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 162,
+   "name": "Professional Jealousy Podcast",
+   "subs": 51700
+  },
+  "UCOg3r9kzluRJ9WBlKrz2G_Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4338.0,
+   "name": "SaaS That App by Delta Systems",
+   "subs": 43100
+  },
+  "UCujSaDUGkOO4YQPYOhL2a6w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Telugu-Talks With LK",
+   "subs": 111000
+  },
+  "UCBOkqyWxbp8jtcsvcHB7qog": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8513.0,
+   "name": "The Investor\u2019s Podcast",
+   "subs": 99700
+  },
+  "UC4fgoQK13MAPjSR6CkCCwVg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1262,
+   "name": "The Kushy Life",
+   "subs": 2320
+  },
+  "UCDsOKnUQnQek7-G7Xc5kB8Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Social Proof",
+   "subs": 621000
+  },
+  "UC6VHyy6c8g-uksdXcKgFOfA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "James MacDonald - Building Tech Teams",
+   "subs": 6700
+  },
+  "UCMR-rPSUI34DRQXUkvFuIUQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7034.5,
+   "name": "South Park Commons",
+   "subs": 44600
+  },
+  "UCWlpXCeBtfM8GVFf6hOR1Yg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9599,
+   "name": "Pharma Talks podcast with Nataliya Andreychuk",
+   "subs": 1070
+  },
+  "UCz6RzD6KG_hH_oHb2kyW5jQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4820.0,
+   "name": "Morgan Stanley",
+   "subs": 108000
+  },
+  "UC4XcpGCELsnI73-fOGF3W1w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2353.0,
+   "name": "MOMENT OF REALITY",
+   "subs": 9470
+  },
+  "UCF95PBBK4Ys9pcgyiZ-iJig": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 22697.0,
+   "name": "Learn With PRT",
+   "subs": 247000
+  },
+  "UCCiHAnmOZBiNH1F8os7zwSQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Michael Furey",
+   "subs": 314
+  },
+  "UC_bdSstwwtPqVMVqS1pxIaQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2656,
+   "name": "Confidence is Cash",
+   "subs": 8040
+  },
+  "UCsNxPNU8k5Vd3Fjg9tyDlGQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Kivuli Files",
+   "subs": 15
+  },
+  "UCzWDnoGsVwJ6lEYi1OL1tpg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 356.5,
+   "name": "Invest Like a Billionaire",
+   "subs": 3160
+  },
+  "UCj9Bk90VeQw-QGs43DLJgcA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 896,
+   "name": "Keisya Devina",
+   "subs": 617
+  },
+  "UCDsFh8GOULSZLY9tKtdYL1A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 173.5,
+   "name": "Alan Hibbard",
+   "subs": 397
+  },
+  "UCVdHAO0njswCoIQUgteIEnA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 71,
+   "name": "Temi Ajibewa",
+   "subs": 5690
+  },
+  "UCHPE6wVBsCHSRii-KlDkA2w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 67,
+   "name": "SAS PLACE",
+   "subs": 164
+  },
+  "UCzUwwlEYZczNz9UXuOZhJ1g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5.0,
+   "name": "DramaVault Stories",
+   "subs": 14
+  },
+  "UCsKsTsyleH5ZInmRTQYomAQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 603852.5,
+   "name": "Vlad Kachur",
+   "subs": 1140000
+  },
+  "UCvTrWbXVFEpz50wr41vWuRg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 136407.0,
+   "name": "Growth Diaries by Zenoti",
+   "subs": 269000
+  },
+  "UC4uwXOKGK4iyiz_jA5J97TA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 48950,
+   "name": "Martin Rowinski",
+   "subs": 223000
+  },
+  "UCI7cV5TqLKbJ1gHM1R6yTbg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 345.5,
+   "name": "Scaling Secretss",
+   "subs": 473
+  },
+  "UChwJUQ_c2N-NGqXEkwiueoQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 30351,
+   "name": "RoboShadow",
+   "subs": 22600
+  },
+  "UCo2tuX3NwdletGIakzJRWzw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 143.0,
+   "name": "Content Cartel",
+   "subs": 133
+  },
+  "UChpWgrkJY_i7F6wwI_TOnrg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15333.5,
+   "name": "Foundr ",
+   "subs": 322000
+  },
+  "UC4bQJhPH_WZ5fCZ-J042SIg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "F-Squared Podcast",
+   "subs": 2070
+  },
+  "UCj_p0OvBVZVVaTv68-0LkZg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11538,
+   "name": "AmpUp for Wealth",
+   "subs": 1090
+  },
+  "UCemqii1eP-fVgijqOqqyFvg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Cole Gordon",
+   "subs": 53600
+  },
+  "UCIN0cN8hgg3xywXCGqwlJFA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Founders Finance Podcast",
+   "subs": 219
+  },
+  "UCpO6jQoNGVVclUKNa1_HrEA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8975,
+   "name": "Aleric Heck",
+   "subs": 120000
+  },
+  "UCAfLPhSt9sTgzf9jK4Usbng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14333,
+   "name": "Metis Strategy",
+   "subs": 105000
+  },
+  "UCYxBWXR_lhAz85MuAcSE9TQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2808,
+   "name": "Business Broker Growth",
+   "subs": 1000
+  },
+  "UCVHblYUEEaYhwZpy13CXktQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3693.0,
+   "name": "Ali Akbar | White-Label Ecommerce",
+   "subs": 43000
+  },
+  "UCK2iEZNeyVi5v824__ETs5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4026.0,
+   "name": "Winning With Shopify Podcast",
+   "subs": 5170
+  },
+  "UCEbJ2UdqRGHfXk41sbv-DaQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2286,
+   "name": "The Insurance Athlete",
+   "subs": 2340
+  },
+  "UCvuRG9bxLtFiqLNaEn9fG_w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1816,
+   "name": "Milbert in the Loop",
+   "subs": 61
+  },
+  "UCuoaR0Dx9-I1tRWBKfjzrNA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 238,
+   "name": "Own The Build",
+   "subs": 817
+  },
+  "UCtvb1c5vVV7d_dlgtmG0XbA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2519.0,
+   "name": "Recruitment Mentors Podcast with Hishem Azzouz",
+   "subs": 63600
+  },
+  "UCJKyVXHhg7BxQNYsavIi0RA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15581,
+   "name": "The Pink Book Podcast",
+   "subs": 6420
+  },
+  "UC5Ll8QZjJBDqtXvZI6LSmHw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 827.0,
+   "name": "To The Point - Home Services VIP Room Podcast",
+   "subs": 17600
+  },
+  "UCDHkvARB3lbVz2lSanASs4A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Reality Capture Network",
+   "subs": 13000
+  },
+  "UCWDAUvqMCfdeSdruAAdF5Zg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Alex Fedotoff",
+   "subs": 87200
+  },
+  "UCUhUeaHgZveJctCC-24y8Vw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1422.5,
+   "name": "James Martin Entrepreneur Podcast",
+   "subs": 2590
+  },
+  "UCyO0SohM01jMTGFHj5eKv_Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 443,
+   "name": "Breakthrough Academy",
+   "subs": 19300
+  },
+  "UCU8pIFdM15ikHCV2gkB1Eqg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1816,
+   "name": "Zamiwe Mwape",
+   "subs": 4780
+  },
+  "UC_1qWafGfdrHmJlGBDlwTDg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 580,
+   "name": "Nick Wholesales Houses",
+   "subs": 2510
+  },
+  "UCk90IGGc3bq4WLxOVTUDsRA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6.5,
+   "name": "Founders 2.0 Conference",
+   "subs": 171
+  },
+  "UCVnIv2xF2wyMMCSKv1qF3pA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1276,
+   "name": "SAP",
+   "subs": 167000
+  },
+  "UCA-DP2U8RyEZ-l3Hm8vDjoA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 547,
+   "name": "finservMarketing",
+   "subs": 177
+  },
+  "UCoxJ1wgtrrVRvVQByrhdHgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1487.5,
+   "name": "HanckFX Business",
+   "subs": 3730
+  },
+  "UCXGnUNcst6_8Yga9EeykGdw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 80,
+   "name": "Unblocked | A Figure podcast",
+   "subs": 147
+  },
+  "UC5acP9FymjC2W4TJFteEpuQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1885,
+   "name": "Robin Bouwman",
+   "subs": 18300
+  },
+  "UCX502l7IeiHUUlcUHQLSCaA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 55178,
+   "name": "Emma Grede",
+   "subs": 362000
+  },
+  "UCiJBXnQXlpAKr0rHagwZSNw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Walter Petrouchin, JD",
+   "subs": 5450
+  },
+  "UCA-mWX9CvCTVFWRMb9bKc9w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Dan Martell",
+   "subs": 3210000
+  },
+  "UCS3c9iafE-OEYLRmncuPQ3Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Michael Burtov",
+   "subs": 206000
+  },
+  "UCEhy5rlSbhflVolcODLZFww": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 13952,
+   "name": "Top Two Podcast ",
+   "subs": 25300
+  },
+  "UC7eAGUj3y0_fLbh7IyibPKA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Founders Journey Podcast",
+   "subs": 370
+  },
+  "UCPLQaWUfHmb3ECk5mHDGzWg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19546.0,
+   "name": "Hard Knocks Business",
+   "subs": 40600
+  },
+  "UCOcZ4fpnXXw5rDJwmmrKX7g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 21328,
+   "name": "Sabeel Podcast",
+   "subs": 42000
+  },
+  "UC1QlW5JRbWuDSXA8_MkY1Sw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 808,
+   "name": "Tom Addison Fine Furniture",
+   "subs": 319
+  },
+  "UCV5T8ufP0QruCylauG9BGKQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1591.0,
+   "name": "Brooke Sears",
+   "subs": 8200
+  },
+  "UCS1PPb2wXfO6o4WXQdYICHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Atul Tyagi | Preschool & Entreprenurship",
+   "subs": 1250
+  },
+  "UCQUNskpqlVMeGTIgUwhN9Mg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3546.5,
+   "name": "The Masterminds With Ada Anambra ",
+   "subs": 2400
+  },
+  "UCMPJnPqwbaW5XO_hz5srSSA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4420,
+   "name": "Women Who Build Podcast",
+   "subs": 973
+  },
+  "UCyN0uR7bKP52RZ6m1z6WcwA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Steve Rolle",
+   "subs": 3160
+  },
+  "UCh9hKgDQ7K1vZqGIIDfjGgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The BEAM Life",
+   "subs": 2540
+  },
+  "UCe47Cy9ZevxaC-kQOUhNBlw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6,
+   "name": "Nevena Bazalac",
+   "subs": 132
+  },
+  "UCv5UVMYkFr7STwYpqcTmofw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3991.5,
+   "name": "No Parental Guidance",
+   "subs": 7300
+  },
+  "UC5XVWxL30WEoB5suwFlS9tg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1676,
+   "name": "Maria Brophy",
+   "subs": 12000
+  },
+  "UCzcbcDCyLhonGpjmTJAuXYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3505,
+   "name": "Home Service Millionaire",
+   "subs": 19900
+  },
+  "UCGrHpw4X5xO533CbkPBj2cw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5052,
+   "name": "Irreplaceable with Devi Sahny",
+   "subs": 1590
+  },
+  "UCtscWUoZcVzlOT-76DxMqyA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1670,
+   "name": "Dan Bolton",
+   "subs": 5550
+  },
+  "UCFY7bG9k28o0nZSauq9AelA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Josh Fear Business",
+   "subs": 1060
+  },
+  "UCbsC5_Kq9oZM5jazWSRoP_w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 357,
+   "name": "Marwan Duibi",
+   "subs": 1500
+  },
+  "UCcqdefYgzdMhjtOrZkQ-hKA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 282.5,
+   "name": "Ryan Schrope",
+   "subs": 4050
+  },
+  "UCYYsXTnhsZJ_2TI_nQnBAxg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 413,
+   "name": "Business Seekho",
+   "subs": 49100
+  },
+  "UCWeNYXrRVXY7O6-jeRqz6uQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1137,
+   "name": "Kari Herrera",
+   "subs": 1660
+  },
+  "UC4xcFhl2nMbseJO9nEl_kog": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2105,
+   "name": "Face Yoga Expert",
+   "subs": 475000
+  },
+  "UCWG2mGVIt4_le855u_M0tHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 34,
+   "name": "Moonpreneur",
+   "subs": 3810
+  },
+  "UCLOzkJ9W9fntCGyYfUwMPew": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 89247,
+   "name": "Patrick Dang",
+   "subs": 443000
+  },
+  "UCLKZ20yD2tNMBOkSDZo4FeQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 26816,
+   "name": "Shane Hummus",
+   "subs": 1770000
+  },
+  "UC0PJYr_yjH0yuYw3vTUsTgw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Business Talks",
+   "subs": 787000
+  },
+  "UCZrMibVnyxPa2YDobMI7DrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The Creator Room",
+   "subs": 43600
+  },
+  "UCDVmftWEKt5QgW8T1FbzwrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1549.5,
+   "name": "BIZVEIL",
+   "subs": 1980
+  },
+  "UCXSMLKi8k62-XvEQ0RiZXHQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 22788,
+   "name": "Sandeep Das",
+   "subs": 160000
+  },
+  "UCnvmEYaefuTIX16cJSQHTKw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4793,
+   "name": "Richa Motwani",
+   "subs": 9470
+  },
+  "UC2Qu2z1WTGbzdDxL3juTMEg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 604,
+   "name": "MB findoc ",
+   "subs": 24
+  },
+  "UCL-vYOODILwkPVDmaGrKlLQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 131,
+   "name": "Richard Yu Reviews",
+   "subs": 174
+  },
+  "UC5YFFBW0l5Jd70ujtsJ6hgg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 94,
+   "name": "Abdul Khaliq Cryptoclass",
+   "subs": 84
+  },
+  "UCCKGu2oivcMhlulPN268FJA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 76,
+   "name": "PRUDENTIA Research and Investment",
+   "subs": 61
+  },
+  "UCj_bZtVhV4SYXsi7EHssVLw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10030.5,
+   "name": "Market Maker Podcast",
+   "subs": 54400
+  },
+  "UCQwflHTyqmwso9g4Mk7H_AA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3466,
+   "name": "Simpli Stocks Hindi | Vikalp Mishra",
+   "subs": 38300
+  },
+  "UCAagF4yJAd4s1bTgU0fG3tg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 884.0,
+   "name": "Forgotten American Pages",
+   "subs": 837
+  },
+  "UCu7qJDjzLmY7Xpnu0CtVmMw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 610.5,
+   "name": "ArbitrageAiden",
+   "subs": 707
+  },
+  "UCMIIKZoCUvu_NJnHVVgxZfA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3537,
+   "name": "Meenal Goel",
+   "subs": 1420
+  },
+  "UC2KlIfGPAXN7BrZJX8Jcf4A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1284.0,
+   "name": "Chris 420 Blaze It",
+   "subs": 149000
+  },
+  "UCsRrO74b-e3OuN4JucUdUmQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5011.5,
+   "name": "BizMoney Explained",
+   "subs": 25300
+  },
+  "UCZ6-dHJvX2K5z0Gx6SGIeWw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 224259,
+   "name": "Print Farm Academy",
+   "subs": 118000
+  },
+  "UCPQ6euLZHr4Jarf_l4d8Fzg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 62670,
+   "name": "Alpha Bodycam",
+   "subs": 5640
+  },
+  "UCK3Sa0blJKUyBmrrM_EBChw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19050,
+   "name": "halley.mp3",
+   "subs": 5930
+  },
+  "UCiv37zZyI0rYXxDQrSLX4dQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 59770.5,
+   "name": "AUZZ STEVENSON",
+   "subs": 61900
+  },
+  "UCCu_U0R5YbhNAC3MsegaK4g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11407,
+   "name": "BeSelfDependent \u2013 Smart Earning Methods",
+   "subs": 4280
+  },
+  "UCzOAAJUiSO2uyu1xyxw__2Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 51646.0,
+   "name": "Side Hustle Nation",
+   "subs": 51500
+  },
+  "UC_8BKDmjs7jWcjtxOUq9xmg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 103259,
+   "name": "Hustle at Home Mom",
+   "subs": 260000
+  },
+  "UCWOntPSILwjrNsqkP0qNsXA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5536,
+   "name": "Reece Against The Machine ",
+   "subs": 803
+  },
+  "UC17X3eRI_fI1_QQEMyopldg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 282,
+   "name": "Rich Habits POV",
+   "subs": 484
+  },
+  "UCi5jpySuUo6z1YYvFxNAI1Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 47984.0,
+   "name": "Chris Tate",
+   "subs": 80300
+  },
+  "UCB0P60Lw6uJcilvct7uPXvA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11504,
+   "name": "Detective Doc Rivers",
+   "subs": 36800
+  },
+  "UCI1oqjWV98nyioPJ_cB2j4w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23563.5,
+   "name": "Retro Reselling",
+   "subs": 48600
+  },
+  "UCweFuIP49kB3ihHy9bKp48g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 78531.5,
+   "name": "JJ Buckner",
+   "subs": 263000
+  },
+  "UCxkHxDw01hUk48UV_zlbaow": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 487791.0,
+   "name": "Casey Simpson",
+   "subs": 897000
+  },
+  "UC12VbrdMMeYbqnz4_BuJbog": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3648,
+   "name": "Memory Box Candle Co",
+   "subs": 169000
+  },
+  "UCsgBbgsFIrT9wsROoyStKeg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Vinay Vimarsh",
+   "subs": 43800
+  },
+  "UC5mFJ8EUQiYADCRzs29VMDQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 21079.5,
+   "name": "Shop House",
+   "subs": 40000
+  },
+  "UCs7DWqklzGiWDVDVg35kDNQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 132682,
+   "name": "Takhayaal - \u062a\u062e\u064a\u0644",
+   "subs": 475000
+  },
+  "UCD4EOyXKjfDUhCI6jlOZZYQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 41353.0,
+   "name": "Eli the Computer Guy",
+   "subs": 1150000
+  },
+  "UCmXmlB4-HJytD7wek0Uo97A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "JavaScript Mastery",
+   "subs": 1280000
+  },
+  "UC-JHxwWL4-WoqyQIYsBvTbA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Davie Fogarty",
+   "subs": 937000
+  },
+  "UC11BGYIZzC_uZI6nrUiDqug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 20369,
+   "name": "Andy Stauring",
+   "subs": 183000
+  },
+  "UClfmfiCecQnsrD4c5ralbpw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 185185,
+   "name": "Romas Ecom",
+   "subs": 50300
+  },
+  "UCpnV-e66RteFHA-KfKWySFg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3950,
+   "name": "Wasif Zafar",
+   "subs": 15800
+  },
+  "UC8HGfwObJ9DwbRX3xmwg1xg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 21003.5,
+   "name": "Nathan Nazareth",
+   "subs": 606000
+  },
+  "UCcEtS_LcOcMexipp3bqpQ4g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 13643,
+   "name": "Raymond Jamba",
+   "subs": 27800
+  },
+  "UClFRVTEqqy61GqsVgxIBWQw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6158,
+   "name": "Ecom Mohit",
+   "subs": 4480
+  },
+  "UCCqVcTuoW2XLGccMkwIgSvA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8562.0,
+   "name": "Alex Robinson",
+   "subs": 22400
+  },
+  "UCpv7ulGanjgaOHUr2q_TTfg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 870,
+   "name": "Gz Ecom",
+   "subs": 672
+  },
+  "UCUcdLQk2jzGoVz_yG6uISJw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1367,
+   "name": "Kostify Raw",
+   "subs": 4110
+  },
+  "UCmyI83ewR86gHmeoYw7RUdA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5103,
+   "name": "Anthony Eclipse",
+   "subs": 92400
+  },
+  "UCDnvn1A4QHA1wJQYIHwKxJQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4384,
+   "name": "TTPAnt",
+   "subs": 4810
+  },
+  "UCzAdI1jj47IaK4D-Jf8o_Uw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2178,
+   "name": "Digitax",
+   "subs": 5940
+  },
+  "UCESLZhusAkFfsNsApnjF_Cg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 673285.0,
+   "name": "All-In Podcast",
+   "subs": 1190000
+  },
+  "UCNFkKIOfSiuukp8BKHUiwdg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3394,
+   "name": "Scott Harrison",
+   "subs": 38900
+  },
+  "UCToSQO0Xu4FU3JuZTvIgxbw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4864.0,
+   "name": "Jim Fahad Digital",
+   "subs": 186000
+  },
+  "UCnq-Ql5IpcHr9FGSqcOc48A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Santhosh Balasundaram",
+   "subs": 397
+  },
+  "UCDGbada8b5CjqtusIqf7zng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "mrvaloriecom",
+   "subs": 6240
+  },
+  "UCJjYP_NElCUBr6Sc4WLYafQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1701,
+   "name": "Richie Hustles",
+   "subs": 99000
+  },
+  "UC1qflfZlOuvw-CQ0UvgbqPQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3407,
+   "name": "UltraVisible Marketing with Nicki Zevola Benvenuti",
+   "subs": 40800
+  },
+  "UCskVl51NoIJgrssNtjacfgw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7324.0,
+   "name": "Startup Council - Scott Fox",
+   "subs": 42800
+  },
+  "UCOOerepxJVap0tn8E_y6XYw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9679,
+   "name": "Trailblazers with Erica Wenger",
+   "subs": 116000
+  },
+  "UCDYgCBnIUAyqiYiKDnrrezA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4589.0,
+   "name": "Lauren Shirreffs | Out of Office",
+   "subs": 1100
+  },
+  "UCdNdZw-5cWfM-tO2PDhe4AQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Galileo Wilson",
+   "subs": 718
+  },
+  "UCHn0krddLMCLMTfE5HPqOXQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9555.5,
+   "name": "Build or Break",
+   "subs": 80500
+  },
+  "UCfuJdhucHxb9ROfMkNIXHLw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 168,
+   "name": "Honest Work Studio ",
+   "subs": 109
+  },
+  "UCrV8RF_YR01g7YxobWOBYiw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 54,
+   "name": "Lawctopus Law School (LLS)",
+   "subs": 190
+  },
+  "UCj0SQY12AlzqbqypuA4m2ZA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 604.5,
+   "name": " Beyond The Veil Mind",
+   "subs": 314
+  },
+  "UCfputgl3UqxYm0aFH31d3nQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 37,
+   "name": "Entrepreneur Podcasts",
+   "subs": 502
+  },
+  "UCsstfKdLw7yVdFj7eG0vRxA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 66,
+   "name": "Dental Unscripted",
+   "subs": 181
+  },
+  "UC2KCs1_BlolHkXlSW44UsVg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 182,
+   "name": "Brand on Tour",
+   "subs": 290
+  },
+  "UCjksHeDKADMqOAbl_tWjo5g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7.0,
+   "name": "Silicon Valley Insider\u00ae",
+   "subs": 85
+  },
+  "UCkwTyR1ZcSC-oqvVNlvjTtQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 17,
+   "name": "Ihab Tabbara",
+   "subs": 287
+  },
+  "UC9kz0PJVDmlWfNmajL_5LcA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 69.0,
+   "name": "WealthOS",
+   "subs": 70
+  },
+  "UCvdgaSC_wt_ROvNMGhHhqUQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 112,
+   "name": "Casey Ryan Quinn",
+   "subs": 419
+  },
+  "UCJsKUXoh7IF3SjWOwpLxmTw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The MedSpa Startup Show",
+   "subs": 1
+  },
+  "UC8dtE8oRqI5rPZCHviCSxwQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 60,
+   "name": "Women of Influence",
+   "subs": 153
+  },
+  "UCUDdcN7wDEnH7-oLQhcDrug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 20,
+   "name": "Fearless Founders",
+   "subs": 1620
+  },
+  "UCIBNMaTOx_gMAjA981c4_tw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 21.5,
+   "name": "Comashal",
+   "subs": 145
+  },
+  "UC3-LovBUVYMNrGcwkWfiJqw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "The Women's Ambition Project",
+   "subs": 3
+  },
+  "UC_stgmvIuutOi_rA1PDscHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Jomaree Pinkard",
+   "subs": 4
+  },
+  "UCsfasHJphdMDFkcse5sQ9Uw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 643996,
+   "name": "Zac Rios",
+   "subs": 495000
+  },
+  "UCZZ5wqI37S11UP1r3CyjBgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 13394,
+   "name": "Twinkle Verse",
+   "subs": 43700
+  },
+  "UC5WD005qJH2KWaorjkr3iNA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 957.0,
+   "name": "Cinderella Theater",
+   "subs": 6870
+  },
+  "UCZv5ozN8OhpJE7ruscHUlRg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 802,
+   "name": "Corporates Revenge",
+   "subs": 995
+  },
+  "UCB-CYLiCM8MBqbuWoikK7Mg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Workers Watch USA",
+   "subs": 133
+  },
+  "UCX_CLzL3x-71EM4viUHtS8w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 363,
+   "name": "The Family Betrayals",
+   "subs": 1770
+  },
+  "UC93YEYlf5IjzKOmY_63C3Sw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18919.5,
+   "name": "GoldenDramas",
+   "subs": 17300
+  },
+  "UCDyvvPTPpQivxLi62-v61ow": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23888.5,
+   "name": "Glitch Clash",
+   "subs": 13000
+  },
+  "UCojZ8izO_P5hXEeFdK4dpyg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 82166.0,
+   "name": "leahhatespoker",
+   "subs": 29900
+  },
+  "UC3kT_CvNJmZ_d_qFed3VS5A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3884.0,
+   "name": "PowerRise Drama",
+   "subs": 2760
+  },
+  "UChfgEIaOKT-7IWIpkbkwgUw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7231.5,
+   "name": "Fallen Remake",
+   "subs": 3160
+  },
+  "UCY-UlEymdA23eo09U9a0FLA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4305.5,
+   "name": "CYBERWOX",
+   "subs": 62600
+  },
+  "UC5HdGWLBkyv4AdXUEzM8MzQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 40628.0,
+   "name": "Tri\u1ec7u Th\u1ecb H\u1eb1ng",
+   "subs": 15700
+  },
+  "UCCqQTh1Fjh4InhVQ8lkQqsg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 897,
+   "name": "Halima Lawal",
+   "subs": 1570
+  },
+  "UCUXFV1dV9vSyRW875wB_25A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Salty Drama",
+   "subs": 254
+  },
+  "UCig57eu0LztX4iEgl_Ld21w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8958.0,
+   "name": "Wildlife Inspired w/ Scott Keys",
+   "subs": 39200
+  },
+  "UCoEb8m8hniKWhwnLxtZMsgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14027.5,
+   "name": "TWISTS OF FATE",
+   "subs": 17600
+  },
+  "UC4ZFt0R3CZXPgtZ5bFryimg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 28182,
+   "name": "lovekoi manga",
+   "subs": 95600
+  },
+  "UCy8iEj62cZ6h9yMuWVypI1A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14574.5,
+   "name": "Claire Holt",
+   "subs": 47700
+  },
+  "UCpy8Wc-vJ_-xjrbnYy3dedg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 509,
+   "name": "FamilyFiles",
+   "subs": 1630
+  },
+  "UCVWDbXqQ8cupuVpotWNt2eg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 27507,
+   "name": "BiggerPockets",
+   "subs": 1270000
+  },
+  "UC6V-W0w53FXnTmLkPEOM-Yw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14364,
+   "name": "HeartDrama Series",
+   "subs": 20700
+  },
+  "UCOPPndNDMRopv0TkIyfagnw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 107.5,
+   "name": "Ali Elaine ",
+   "subs": 355
+  },
+  "UC_Hh2aVXM4eKNjhtB-frBVw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23199.5,
+   "name": "Jamee",
+   "subs": 19600
+  },
+  "UCai46vaxkuaPeRcEuRr_LcA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23112.5,
+   "name": "Traders Room South Africa",
+   "subs": 109000
+  },
+  "UCgiGPlQJ9k6eX3RZBW77_2w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Fretchie D Explorer",
+   "subs": 131
+  },
+  "UCqIdb37_A89y3_8IsqYUu8w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 82314,
+   "name": "Chris Yoon",
+   "subs": 295000
+  },
+  "UC4FuiolnFPGg5uWH0RN2-Yg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Elvis W.",
+   "subs": 37700
+  },
+  "UCTMuAmUtkS6MWMo9aBypisg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5813.5,
+   "name": "BudgetForLife \ud83d\udcb8",
+   "subs": 5160
+  },
+  "UCvcxTPpZiYBtJ8UaxTR3VVQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Chirag Rathod | Upper Circuit Stocks",
+   "subs": 5120
+  },
+  "UC2QG4VyJd43zkneI9LdpUZQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Blake Bertagnolli",
+   "subs": 34500
+  },
+  "UCGnFz5h-2SNwpscujCEauNg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1369.0,
+   "name": "The Fight Business ",
+   "subs": 735
+  },
+  "UCkjZG9-I22ykG2pGjyz0qKw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2798,
+   "name": "Dominic Baptist",
+   "subs": 37300
+  },
+  "UCsWwjvNg5I4Zs0ExumXRk1g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2719.5,
+   "name": "Manish Dourwal",
+   "subs": 4680
+  },
+  "UCeRrDwUGeOrBovRaQrxn9Hw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1245.0,
+   "name": "OliShoppy",
+   "subs": 333
+  },
+  "UC1nBZreWJArdFgiIu3BTeGw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 769.5,
+   "name": "Recruiter Preston",
+   "subs": 46300
+  },
+  "UCxILreIU7HDvHNV8NVYwXkw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 947,
+   "name": "HelloGoodTrade",
+   "subs": 932
+  },
+  "UCiOfhg1b7xqj8A3RyzjXVLg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 250,
+   "name": "Convicted Bull",
+   "subs": 772
+  },
+  "UCBFQ_43MCI9tJ8tB6m9q92g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Stephen Keighery",
+   "subs": 204
+  },
+  "UCFMDplOxfdbwnwMh_3IQCNg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Bigg Trucks News",
+   "subs": 1140
+  },
+  "UCj2NnVK7lDDw5fM8b8vfdHQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 261,
+   "name": "Johann Sathianathen",
+   "subs": 2470
+  },
+  "UC2M1DJSEmJHlOmcyMeDNAcg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 79,
+   "name": "Samuel Marco",
+   "subs": 2410
+  },
+  "UC07E3peJ4371_JZU-wd1SEg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 295.5,
+   "name": "Lestarking",
+   "subs": 777
+  },
+  "UCAVz1VQh-8Ij8QvarVzRIRA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 93.5,
+   "name": "Real Estate Magazine",
+   "subs": 942
+  },
+  "UC3GxxFnTkQZgfqYHKMr744Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 99.5,
+   "name": "Jack Rayner",
+   "subs": 1450
+  },
+  "UCWruRP1aPzuAyHNpZJJyAKw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 98,
+   "name": "Master SMC Trading",
+   "subs": 224
+  },
+  "UCIMrLLOL8SFNye7igIke9IA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 218.5,
+   "name": "Ben Wheeler",
+   "subs": 100
+  },
+  "UCIwyQn9S5cbT3GlZsVu6MQA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 139,
+   "name": "RepSelect",
+   "subs": 980
+  },
+  "UCf5sku1tOaaT9Ak-SlHnBTg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 180.5,
+   "name": "The Multibagger Journey",
+   "subs": 658
+  },
+  "UCE5ExLaswRdKoI3SSoDclZg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 335,
+   "name": "Benny Trades",
+   "subs": 1300
+  },
+  "UCysx7XOipD3X-7jH3HQO2yw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Taiwo James Isaac ",
+   "subs": 1030
+  },
+  "UCcHvwlAzXtQDHoJodN7V-dg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 120.5,
+   "name": "LanceG",
+   "subs": 4
+  },
+  "UC-sPI6aY4-ZhuYaJWORrEXg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Tony Wu",
+   "subs": 2
+  },
+  "UCVtjFKYXkDtpPrrhtSDlNxw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Second Life Stories",
+   "subs": 0
+  },
+  "UCv1fdoSZMsz0naCg6iGGQYg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Stock update target creations",
+   "subs": 914
+  },
+  "UCpPl1segzSCxvyCZUdQ-K-g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Gen-ZAwareness",
+   "subs": 45
+  },
+  "UCFO3BjEDQWCZIDeodLChqtg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 60.0,
+   "name": "The Estate Agent Consultancy",
+   "subs": 807
+  },
+  "UCsGlG-Nm4jlQL1UUWUbmMCw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 408.0,
+   "name": "Rishi Smma",
+   "subs": 516
+  },
+  "UC7v0CoLzne10r07qWwWsZxQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1133,
+   "name": "Rubina Shrestha",
+   "subs": 48800
+  },
+  "UCMGDYdHJbhBakhQ17rYusOw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 107,
+   "name": "Yash Vira",
+   "subs": 52
+  },
+  "UCw55Gaf3k1AMIkFksTqRhZQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 603.5,
+   "name": "Praveen Shanchayan",
+   "subs": 516
+  },
+  "UCVNXIKjlYtXxCts9b3l-MMA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 657.0,
+   "name": "Tyler Arnott",
+   "subs": 1220
+  },
+  "UCqhEiRg83j5i_xK5RB6KqxQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 116,
+   "name": "Matt Gaucher",
+   "subs": 208
+  },
+  "UCpGznx5qMXpfc7tmrVNt38Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 89.0,
+   "name": "88.5 Soufriere FM",
+   "subs": 2230
+  },
+  "UCWj3CNCWAkfGJlYv2p8_l7g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 140.0,
+   "name": "ayubprints",
+   "subs": 97
+  },
+  "UC7ILSYRJYzrwmzJLpa8HGhA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "emilia koczorowska",
+   "subs": 17
+  },
+  "UCMybi4fklhVXPn2YN3zU_bA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 157.0,
+   "name": "Imran Nadir",
+   "subs": 1610
+  },
+  "UCrILgRIo_DCFALk1d6mY-BQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Ashmit Shahi Podcast",
+   "subs": 11400
+  },
+  "UCe9aHYRAD1UvwaUPQEFpmmA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 968.0,
+   "name": "Haroon Khan",
+   "subs": 8830
+  },
+  "UCDxhBSgPvrFvyXLdpmygDhg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6736.5,
+   "name": "Edward Sturm",
+   "subs": 78900
+  },
+  "UCUj1nvoXZ-ONeI-q4a8GIZg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Raida",
+   "subs": 1770
+  },
+  "UC2H7Vsqu5aZaVAfRtwEmdCg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2024,
+   "name": "Matthew Larsen",
+   "subs": 21200
+  },
+  "UCQ3sv1SucPgowoN_nPliy4Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Michelle Thompson",
+   "subs": 1050
+  },
+  "UC4ABSBM8AOHrLyLEMdNTOQQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1517.5,
+   "name": "steckogp",
+   "subs": 3840
+  },
+  "UCxBhiU6DrRpaEM_oz4B3zlw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 885.0,
+   "name": "Paolo Trivellato",
+   "subs": 2540
+  },
+  "UCkrcdFOrIuDpJGatkiMkfxw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 746.0,
+   "name": "Carson Reed Results",
+   "subs": 64
+  },
+  "UC-PiflC-0CEcrq3GYPXx3UQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1555,
+   "name": "Jack Mason",
+   "subs": 5200
+  },
+  "UCTeyUTjajS5LXqTe4ct4LFg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1492.0,
+   "name": "Kristaps Kukainis",
+   "subs": 3520
+  },
+  "UCoyN-yUkLlbsnoqCAGsyJzA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Georgia Wellman",
+   "subs": 2090
+  },
+  "UCbjjMgXaAng811bxj4Otfqw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Deino Media",
+   "subs": 1320
+  },
+  "UCluTSRJIpCqh5IFFMRcDSyA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 384.0,
+   "name": "Dr. Lisa | Live Coach & Agent",
+   "subs": 2080
+  },
+  "UCttntiNdHra_ryos4sOcHFg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Growthack | Beyond SEO\u00ae Podcast",
+   "subs": 98
+  },
+  "UC_gO7zjIIW1HZ6IkquOvCfQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Ben Vega",
+   "subs": 8
+  },
+  "UCJMn-kqHqkpqgemhqWBZ2Aw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 528.0,
+   "name": "Harut",
+   "subs": 13700
+  },
+  "UC8lhba62I4lY4kq8AAGP6zA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Brian Downard | Prospecting On Demand",
+   "subs": 4390
+  },
+  "UC5hu0-VvpbHaNTV4zGWYs4w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "AMT MEDIA",
+   "subs": 191
+  },
+  "UC2M3OLgpLYll5VvWUj7Am5A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 288.5,
+   "name": "Bosky Nathwani",
+   "subs": 95
+  },
+  "UC-syUnX4AWnFbwH9u4bfyZQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Joost Mijnarends",
+   "subs": 1220
+  },
+  "UCinu1ZzsigystoOPczTxAAQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 286.0,
+   "name": "Kiryl Melnichenka",
+   "subs": 302
+  },
+  "UCaEEaGzNVKjbO5RN4NxERmg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 104.5,
+   "name": "Tom Careedy",
+   "subs": 249
+  },
+  "UCN0jrOWkUSq0wHI9uN8PpfQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 141.0,
+   "name": "Luke Shalom",
+   "subs": 716
+  },
+  "UCU0NVib5FipurG46cHLsClw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 301.0,
+   "name": "Steve Weiss",
+   "subs": 208
+  },
+  "UC4GfUb5WK-tpKEa8xBhTVCA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 221.5,
+   "name": "FairTV Government",
+   "subs": 905
+  },
+  "UCLup4PhXAWuczQ0mvLdc8iQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 44,
+   "name": "Danni Greene | The realities of running a business",
+   "subs": 54
+  },
+  "UCe2V_9UOubgHu6L3OOOGeXw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 36.0,
+   "name": "Jeff Miller",
+   "subs": 732
+  },
+  "UCn99oZ2iFxNCh9sQvGIYTXA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 72,
+   "name": "Oktopost",
+   "subs": 620
+  },
+  "UCErb1Peaqa_WPt-Ke12XDpg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 66,
+   "name": "Tiana Leigh",
+   "subs": 85
+  },
+  "UCpTqeUbxdPMwbhiBs3TzdAA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 43.0,
+   "name": "DrupalSouth",
+   "subs": 1350
+  },
+  "UCGhTO4qhx2CmQvw8JMlL0Ag": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 26.0,
+   "name": "Agency Management Institute",
+   "subs": 808
+  },
+  "UC_hK9fOxyy_TM8FJGXIyG8Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2778957.0,
+   "name": "Dhar Mann Studios",
+   "subs": 27900000
+  },
+  "UCg18_1IaazL9VqBegOOt2tQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2720534,
+   "name": "Layze",
+   "subs": 2620000
+  },
+  "UCVMJPRXrBIOFDBZEaF-_pEA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1958,
+   "name": "Adobe Live",
+   "subs": 3160000
+  },
+  "UCABR204CFV9ZoMz69TyspzA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Daniel Priestley",
+   "subs": 230000
+  },
+  "UCspXNdPZZr03OOaXXIwRMgQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4995.0,
+   "name": "Grocery News Daily",
+   "subs": 3250
+  },
+  "UCPSzvdj-CiWPr4QaA494Wwg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Exit Five",
+   "subs": 2990
+  },
+  "UCQbWqWYVpFdKp8oMi8s50eQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11452.5,
+   "name": "Himanshu Goel",
+   "subs": 135000
+  },
+  "UCROsCSoY7I_QZuS4QGQckOA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14575,
+   "name": "ItsKeaton",
+   "subs": 87400
+  },
+  "UCANX6zfIPzBIT8hPYIZRR1w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 23944.0,
+   "name": "Bluu Drama",
+   "subs": 13400
+  },
+  "UCggnggcbaSzCzKSteKOlzng": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4027,
+   "name": "Race Service",
+   "subs": 19400
+  },
+  "UCDjAXnbX0FMmuT9nTZ6JpDQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3990.0,
+   "name": "Finaltouch",
+   "subs": 6780
+  },
+  "UCKVTwtzqpcq6zKUTKleJzUw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "FutureProof Business Podcast",
+   "subs": 3260
+  },
+  "UCSU59tHxSfPFqfqaGDeYeYQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4983,
+   "name": "Cindy Serra",
+   "subs": 139000
+  },
+  "UCfELpcdi_Oe9aZpGuvPB0ug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4206.5,
+   "name": "James Smith ",
+   "subs": 63800
+  },
+  "UCu-hNaseRte-gR-jMOWInXg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3169.0,
+   "name": "Alexa Saarenoja",
+   "subs": 64500
+  },
+  "UCAnwjM8NoHx_Bz4fBpm8btQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3562.0,
+   "name": "James Sinclair's Podcast",
+   "subs": 11800
+  },
+  "UCxQCXNQOWgROc8gUpH5aFuQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1886.0,
+   "name": "Gusten Sun",
+   "subs": 40500
+  },
+  "UCeTil-PgVVgRAneNmvcRR-Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 41.0,
+   "name": "Ads Optimizer",
+   "subs": 2550
+  },
+  "UCmWN24OzFacM6VA1qWqmFsw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 212.5,
+   "name": "Reza Hooda",
+   "subs": 2980
+  },
+  "UCV73DubNYAsbV5s8OW1YmRA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 577,
+   "name": "Brandon Forbes",
+   "subs": 25300
+  },
+  "UCfNzBhXkbq_ZpzGTidG0vxw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 703,
+   "name": "Above Asking",
+   "subs": 473
+  },
+  "UCdZyJCQz1eIIJX-72O-E3Iw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1869.0,
+   "name": "Everything MSP",
+   "subs": 78400
+  },
+  "UC46wWUso9H5KPQcoL9iE3Ug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1401.5,
+   "name": "CodingPhase",
+   "subs": 122000
+  },
+  "UCWjjv3NCbgqN3XaEuw_VOsQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1163,
+   "name": "Cristian Digital Products",
+   "subs": 1070
+  },
+  "UCEN3kHWlGo8nW92MO8CzW7A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1669.0,
+   "name": "Louis Appert ",
+   "subs": 1980
+  },
+  "UCxvVyqeuCyVL1j6-43l4ixQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 75,
+   "name": "Anthony Chestnut",
+   "subs": 116
+  },
+  "UCmYLTuPDV2gfP1WErd4dHxQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 427,
+   "name": "Dan James",
+   "subs": 974
+  },
+  "UCSNgmCzsv6jS_R5bsHmBoyQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 53.5,
+   "name": "Akanksh Adki",
+   "subs": 41
+  },
+  "UCeq982nE7dmUrby81-VcnKA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 198,
+   "name": " Black Struggle",
+   "subs": 107
+  },
+  "UCMnuVHembQTWUIcTVEQKFiQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 123,
+   "name": "Casey Brown | Content Gets Clients",
+   "subs": 56
+  },
+  "UCA_dPhV99Y-yOqGipjkRuow": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 93,
+   "name": "Gabriel Onutu",
+   "subs": 198
+  },
+  "UC52c-NO5JbOagTsf8C7KWvQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 140.5,
+   "name": "Success School With Steph & Tim Frey",
+   "subs": 3070
+  },
+  "UCDKH2EaxeWiULJEYeYv3zqQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 58.5,
+   "name": "Steve Fretzin",
+   "subs": 734
+  },
+  "UCNJIf27diBQKfFPe3kylekA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 63.0,
+   "name": "Format - Portfolio Websites for Creatives",
+   "subs": 1400
+  },
+  "UCkJ-KXwiT-NHj_N8x3fkIqA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 51.0,
+   "name": "Llama Lead Gen",
+   "subs": 26
+  },
+  "UC0_xO9qFzzyWMJ1oJ-kQehA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Abbas Growth Operator ",
+   "subs": 12
+  },
+  "UCOrpOdgSC-7zTizkyaYGqPA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 15.0,
+   "name": "Megan Wing- Coaching",
+   "subs": 258
+  },
+  "UC0ywo_r9N1YTjmMd5cs_LcA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Nabila Bakar",
+   "subs": 8
+  },
+  "UCiFpRtZdrPZmcFVt3KYcXBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 835,
+   "name": "Ethan Welby",
+   "subs": 4350
+  },
+  "UCz9etBqzEUskdHkkM_epg8w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 199,
+   "name": "Jimmy Marshall | YouTube for Business Owners",
+   "subs": 322
+  },
+  "UCtz8s6nPLvrVQ4YhOJz6DSg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 81950.5,
+   "name": "Young and Profiting",
+   "subs": 185000
+  },
+  "UCAlwrsgeJavG1vw9qSFOUmA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "AIM Network",
+   "subs": 387000
+  },
+  "UCchfCBPdLeDf5hjKUmGpVqQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 14506,
+   "name": "Alicia Lyttle",
+   "subs": 217000
+  },
+  "UCt575Zd9Tbj4G5zWYS3bd2Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Ryan Deiss",
+   "subs": 63400
+  },
+  "UCNHUzS7oKewDbz4_sSQDbCw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6178,
+   "name": "Pat Miller",
+   "subs": 6830
+  },
+  "UCSafmtncH6yEH4K1nE9ZLtg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 10120.5,
+   "name": "Quiet Wealth",
+   "subs": 1300
+  },
+  "UCUBH3S3q1IdJI-13P82Rbcg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4331,
+   "name": "PowerShortDrama AI",
+   "subs": 16700
+  },
+  "UCNZ4UuDLoboBZimPDKq-0PA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18913.5,
+   "name": "Antler Global",
+   "subs": 51000
+  },
+  "UCP-XPO-6p7hoHpCK8hZ-QQw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9342,
+   "name": "Curious Data",
+   "subs": 2390
+  },
+  "UCYYmeWivVqdlVVmMMFUdjHQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 42139.0,
+   "name": "The Humphrey Show",
+   "subs": 4970
+  },
+  "UCdsZX1qiQSUF4BB70FH2zrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7589.5,
+   "name": "Solutions Review",
+   "subs": 341000
+  },
+  "UCYo0j8cFLWX600sCslKdbQg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 39195.0,
+   "name": "Entrepreneurs Chat Podcast",
+   "subs": 71800
+  },
+  "UCsdrzuaCvdI2hrtUfUtIAPA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Tim Chao Business",
+   "subs": 10500
+  },
+  "UCGmOSiVKVIknG7y7uyQer_A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 446,
+   "name": "Mr. Pickle",
+   "subs": 19
+  },
+  "UCBNX6_ZMlUYT2LMROQmF32A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 582,
+   "name": "Dan Wardrope",
+   "subs": 22900
+  },
+  "UC0iSvnHCOWeDPNnjRByH2Cg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 440,
+   "name": "Wyatt Webber",
+   "subs": 984
+  },
+  "UCWqdb9rPfLGyZ3MdO5QxZpQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 20798,
+   "name": "Vector Consulting Group",
+   "subs": 100000
+  },
+  "UC8JBFZ0OTyD7GibXXIMjxOg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1344,
+   "name": "Amazing Speakers",
+   "subs": 3930
+  },
+  "UCITFh4mnUAocj8FExstBk6Q": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2860.5,
+   "name": "Developer Reborn",
+   "subs": 4080
+  },
+  "UCuzbImxdBNTUeolGXpLVL0A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 18714,
+   "name": "Jeremy Haynes",
+   "subs": 57200
+  },
+  "UC0NQX39Z7En8qcxSJYNPyJA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1359,
+   "name": "Jump First Academy",
+   "subs": 2590
+  },
+  "UCaVbo_Y5UwAxWt8ArEepZRQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 696.5,
+   "name": "Charlie Phillips",
+   "subs": 5060
+  },
+  "UCnI7LqK3s2NejIDggWNVTNQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 157.5,
+   "name": "Heik Stepanjan",
+   "subs": 397
+  },
+  "UC3ThNhO2o1o_lYfsOq5BaHw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1022.5,
+   "name": "Sebastiano Sola",
+   "subs": 3130
+  },
+  "UCIzwEhdLUp1f02VxsGJqQUg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 276,
+   "name": "erin ireland ",
+   "subs": 145
+  },
+  "UCiYFOodJQrITFnXUKngLh4A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 291.5,
+   "name": "Mehdi Scales",
+   "subs": 229
+  },
+  "UCz4aPNnXb7c3KtvELadqkIw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 904,
+   "name": "Mike Fars",
+   "subs": 332
+  },
+  "UCpZcnB7rxY_JLAE90SXzlJg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 314.5,
+   "name": "Scott Henry",
+   "subs": 1900
+  },
+  "UCdJ4FytvmlOZapYrGF1b1Jg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Danny Smith | Leakproof by Aslan\u2122",
+   "subs": 5
+  },
+  "UCf1fVv2AvmO4zCylxG7adCg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 182.5,
+   "name": "Alessio Pieroni",
+   "subs": 1130
+  },
+  "UCQ7iqjrnYfzKhzLioL9IgdQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 203,
+   "name": "Ben Arbotante ",
+   "subs": 298
+  },
+  "UCAu6HP96vGqrCQrkhGNy1Qg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Quan Nguyen",
+   "subs": 2
+  },
+  "UCij52txSyPI__qbwsAMBVTg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 128,
+   "name": "Andres Mego",
+   "subs": 529
+  },
+  "UCMZkm1NXSn0N08qgMJekUPA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 85,
+   "name": "Natalie Magee",
+   "subs": 521
+  },
+  "UC720poCpCbLMGFHM40chRhQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 159,
+   "name": "Shaqir Hussyin - FUNNELS. com",
+   "subs": 14200
+  },
+  "UC46L7pvgmQCwEEq4TXtY2FA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 149,
+   "name": "Dustin Trella",
+   "subs": 73
+  },
+  "UCXbS2jUZjwqs_Xm3xsjOkkQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 61.5,
+   "name": "Maciej Choromanski",
+   "subs": 169
+  },
+  "UC6fXHTME8sgtIhvoVQOQQKQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 229,
+   "name": "Daniel Eniolu",
+   "subs": 108
+  },
+  "UCIrWVyRh5N3J9AX0fht0qSw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 293,
+   "name": "Serge Szumi",
+   "subs": 2990
+  },
+  "UC9z0LFKthHgL59UA-0esmUw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 101,
+   "name": "ur high ticket sales bff",
+   "subs": 1000
+  },
+  "UC3L_H3Qg2n9Giu7SiuAoeyw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 109,
+   "name": "John Meese",
+   "subs": 448
+  },
+  "UCvVODj7y5PJsr-19Rm1JYmg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Valeron",
+   "subs": 4
+  },
+  "UCmcD5ws1jD1W5YwamDQTscw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 210,
+   "name": "Callum Dunlop",
+   "subs": 35
+  },
+  "UCaJ0xMCiZTKo5jXNR7brBSA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 51,
+   "name": "Zak Rawson",
+   "subs": 42
+  },
+  "UCs5-hIU7q8LIG3NT_jQEKWg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 106.5,
+   "name": "Ramzi Tafreshi",
+   "subs": 267
+  },
+  "UC6zIEThIFEKrub6DbsEJYtw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 54.0,
+   "name": "Andrew Keiller",
+   "subs": 154
+  },
+  "UCau1-d-2IaspjZb_wFkpoXw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "jesse cloud",
+   "subs": 378
+  },
+  "UCVpnpdggaCkeScgaNpEDtaQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Demi Bernice",
+   "subs": 30200
+  },
+  "UC2NA1jHJrld6FMv1zxB7IrQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 120.5,
+   "name": "ADEEP KONNUR",
+   "subs": 78
+  },
+  "UCJbD2Rn5Xz9JCtNY7LChYZA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 77,
+   "name": "Kayvon Kay",
+   "subs": 51000
+  },
+  "UCVt7KrOcYJMt_L84Dzek1UQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 39,
+   "name": "Enoch Leffingwell ",
+   "subs": 855
+  },
+  "UCYkqyzON9ya0-m4FejKOkhg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 82.0,
+   "name": "Sam Hutchins",
+   "subs": 11
+  },
+  "UCXHyv8wyUJoRU2XDqZ7q-Dg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 16,
+   "name": "Nate Ryan",
+   "subs": 2360
+  },
+  "UCkREo69sxas8TG3gkda_-7g": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19,
+   "name": "Christine Williams",
+   "subs": 470
+  },
+  "UCSQW8c90YFZVU1hHs-4Lsgw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 49,
+   "name": "Andrew T",
+   "subs": 13
+  },
+  "UCC575d9Z7TJJPaZVH5ICs1w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 594.0,
+   "name": "Pantry Wise Folks",
+   "subs": 1930
+  },
+  "UC8q-o2Ug85BclG65gG4yfXw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4918.0,
+   "name": "Tracy Tips",
+   "subs": 257000
+  },
+  "UC4uywn0GzWZ0ZDL6vKD8OCg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5031,
+   "name": "Everyday With Auntie Hana",
+   "subs": 5740
+  },
+  "UCPZGxXJn3ur6dqnYael24Cw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3013,
+   "name": "Lauren & Connor",
+   "subs": 7230
+  },
+  "UCPZDrzuoMENZ13KoAIVnEqw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 25507.5,
+   "name": "Flipping Junk",
+   "subs": 96900
+  },
+  "UCDlXLtRF0mKlypdcAbJd_Uw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 42740,
+   "name": "Marshall Crews",
+   "subs": 185000
+  },
+  "UCDfyasEPlV7m23kcdaJ3glg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 9361,
+   "name": "Hannah Gardner",
+   "subs": 119000
+  },
+  "UCw9Yjk4De_l21-sxLUvCbTw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Hedge Fund Tips",
+   "subs": 72600
+  },
+  "UCAsBqw_Mf5-F2p2dMX1fCQQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 27864,
+   "name": "Maria Draganova",
+   "subs": 193000
+  },
+  "UCMJDumwT6_HpYR7KWSZGHKg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6504.5,
+   "name": "The Flip Factory",
+   "subs": 24000
+  },
+  "UCjn3r8n8JPuMhQTPcI1R89A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2146,
+   "name": "Savvy Senior Tips",
+   "subs": 2030
+  },
+  "UCI2u1lmVFzzYECugHsK-JjQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6492.0,
+   "name": "heatherstudio",
+   "subs": 160000
+  },
+  "UCz4onWYk5ABfmn7GFA6o1cQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 3909,
+   "name": "Melissa C",
+   "subs": 10300
+  },
+  "UCBvi8YJjMosEDFm5gKRfhJQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Brian Mark",
+   "subs": 32100
+  },
+  "UCS8TT9Wa8-QFXlNc9rgEJIQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1880.5,
+   "name": "Urban Daisy Clearance",
+   "subs": 1610
+  },
+  "UCCs5Pq5w6poGOLCezsUAIMQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4539.0,
+   "name": "Rebecca Katzman",
+   "subs": 5880
+  },
+  "UCBqvoHilLfFeal09tYVgwxA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1053,
+   "name": "TCGplayer Seller",
+   "subs": 3140
+  },
+  "UCLoBfqIFmkv87Fn6uyOKZAQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Reseller Profit Lab",
+   "subs": 64
+  },
+  "UCOZUo11Szao4OVfbX9jQS5A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 449,
+   "name": "Nick Njuguna",
+   "subs": 1420
+  },
+  "UCmhr8olRcRKC3dznk7smKFw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 450.0,
+   "name": "BrownFace in Bloom",
+   "subs": 4210
+  },
+  "UCrkBFVXXz_SLS0SQKY60WqA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1182.5,
+   "name": "Riverbend Resale",
+   "subs": 3900
+  },
+  "UCOCQzL6Tzf7uwQayRi-TZHg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 523,
+   "name": "Single Mom Review",
+   "subs": 2470
+  },
+  "UCS9FKUf_zmNpNku49aMFA6A": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1128,
+   "name": "Chidinma Favour Andrew-Nwuche",
+   "subs": 1590
+  },
+  "UCuDEocgdNI5sYSQaGxemBlA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 210.5,
+   "name": "Kay's Flower School",
+   "subs": 24400
+  },
+  "UC7AJerVjb40Dbqjx2cd6-Kw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 42395.5,
+   "name": "Send It! Podcast by Chase Dimond & Jimmy Kim",
+   "subs": 106000
+  },
+  "UCbonrAHrxSXtVcdJRgOHcBA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 29262,
+   "name": "ethercycle",
+   "subs": 346000
+  },
+  "UCVrbG75SpMfvIo0P0wkk8jw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1394.0,
+   "name": "Convology",
+   "subs": 11800
+  },
+  "UCh04CepWeaJT7wJUIgnmzJQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4998.5,
+   "name": "Jotform",
+   "subs": 197000
+  },
+  "UCrTM99vgBZlNMgEz7i56QwQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 11350.0,
+   "name": "Peaky Ads \u2013 Marketing Podcasts & Interviews",
+   "subs": 24600
+  },
+  "UCeq8LcFQ3ee_p8b-eYTARsg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 865.5,
+   "name": "Sub Club by RevenueCat",
+   "subs": 7330
+  },
+  "UCJT57seMjEBJ7_FGF6kHRbg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 4963,
+   "name": "James Burke",
+   "subs": 2110
+  },
+  "UCgBDUCiYJH0HKwRfSuCjQPw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 6433,
+   "name": "College Point DU",
+   "subs": 2180
+  },
+  "UCy1GQUIGW4ukubK7drCIwDQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 19059.5,
+   "name": "Spencer Pawliw",
+   "subs": 30000
+  },
+  "UCPjLglzn-pZEsHg6FvIDLVQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8576,
+   "name": "Commerce Roundtable",
+   "subs": 2120
+  },
+  "UC4XbvjFlacxn2Uw6HSICrtg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7117.5,
+   "name": "Masha English",
+   "subs": 970
+  },
+  "UC4ISroJnBJiXdaEND3SY3iA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5002,
+   "name": "RK Centre",
+   "subs": 130000
+  },
+  "UCuGneytUApsb7SEynqoZ0ug": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Operators Podcast",
+   "subs": 36100
+  },
+  "UCnPMarkPEGzk-3fTM9Jxgcw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 8434.0,
+   "name": "Stripo Email Design Platform",
+   "subs": 4870
+  },
+  "UC7nSEWmFmKl5l55T5icmNVw": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Laundromat Millionaire",
+   "subs": 75000
+  },
+  "UCZ6s1rY4dYmcTt3jfCBd1NQ": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 5612.0,
+   "name": "Caro Dubi - Marketing de Resultados",
+   "subs": 46200
+  },
+  "UCsqOTQGlpBIQ_F5YT6IBUZg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": null,
+   "name": "Pao Peressotti ",
+   "subs": 26400
+  },
+  "UChq0O-Nb05OrWPglKV5w4bg": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 7331,
+   "name": "Aprendamos Marketing",
+   "subs": 684000
+  },
+  "UCroeMSea_O-xfgDvgbJGVQA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1777.0,
+   "name": "MicroConf",
+   "subs": 12400
+  },
+  "UCZUIFSCrgcmCH0QQ4bfysrA": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 2472.5,
+   "name": "Jasper Aiken",
+   "subs": 44000
+  },
+  "UCL0u5uz7KZ9q-pe-VC8TY-w": {
+   "at": "2026-12-22T16:44:08.996081+00:00",
+   "median": 1306584.0,
+   "name": "Candace Owens",
+   "subs": 6060000
   }
  },
  "last_run": {
-  "at": "2026-12-22T13:43:24.022872+00:00",
-  "added": 1025,
-  "from_channel_scans": 859,
-  "searches": 57,
-  "units": 8937,
+  "at": "2026-12-22T16:44:08.996081+00:00",
+  "added": 642,
+  "from_channel_scans": 560,
+  "searches": 66,
+  "units": 9000,
   "phase": "fill",
-  "total": 4517
+  "total": 5159
  }
 }
