@@ -57,6 +57,9 @@
   <div class="controls">
     <input type="search" id="q" placeholder="Search a title, keyword or channel…" autocomplete="off">
     <select id="niche"><option value="">All niches</option></select>
+    <select id="face">
+      <option value="1">With face</option><option value="0">Faceless</option><option value="">Both</option>
+    </select>
     <select id="min">
       <option value="5">5× and up</option><option value="10">10× and up</option>
       <option value="20">20× and up</option><option value="50">50× and up</option>
@@ -111,10 +114,11 @@ fetch('data/outliers.json', {cache:'no-store'}).then(r => r.json()).then(data =>
 }).catch(() => { $('meta').textContent = 'No data yet'; $('list').innerHTML = '<div class="empty">The first collection hasn\'t run yet. Check back after tonight\'s run.</div>'; });
 
 function apply() {
-  const q = $('q').value.trim().toLowerCase(), niche = $('niche').value, min = +$('min').value, age = +$('age').value, sort = $('sort').value;
+  const q = $('q').value.trim().toLowerCase(), niche = $('niche').value, min = +$('min').value, age = +$('age').value, sort = $('sort').value, face = $('face').value;
   const cutoff = new Date(Date.now() - age * 864e5).toISOString().slice(0,10);
   const words = q.split(/\s+/).filter(Boolean);
   shown = all.filter(v => v.s >= min && v.d >= cutoff && (!niche || v.n === niche) &&
+    (!face || (v.f == null ? face === '1' : v.f === +face)) &&
     words.every(w => (v.t + ' ' + v.c).toLowerCase().includes(w)));
   shown.sort((a,b) => sort === 'd' ? b.d.localeCompare(a.d) : b[sort] - a[sort]);
   page = 0; $('list').innerHTML = ''; render();
@@ -128,7 +132,7 @@ function render() {
       <div class="score ${v.s >= 50 ? 'huge' : v.s >= 20 ? 'big' : ''}">${sc(v.s)}×</div>
       <div><div class="title">${esc(v.t)}</div>
         <div class="sub"><b>${esc(v.c)}</b> · ${fmt(v.v)} views · usually ${fmt(v.m)} · ${ago(v.d)}</div></div>
-      <span class="tag">${esc(v.n)}</span>
+      <span class="tag">${v.f === 1 ? 'Face · ' : v.f === 0 ? 'Faceless · ' : ''}${esc(v.n)}</span>
     </div>`).join(''));
   page++;
   $('more').hidden = page * PAGE >= shown.length;
@@ -159,7 +163,7 @@ $('close').onclick = close;
 $('overlay').onclick = e => { if (e.target.id === 'overlay') close(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 let t; $('q').oninput = () => { clearTimeout(t); t = setTimeout(apply, 150); };
-['niche','min','age','sort'].forEach(id => $(id).onchange = apply);
+['niche','face','min','age','sort'].forEach(id => $(id).onchange = apply);
 </script>
 </body>
 </html>

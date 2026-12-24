@@ -32,6 +32,10 @@ CHANNEL_CACHE_DAYS = 14
 SWEEP_CATS = {"27": "Education", "26": "How-to & Style", "28": "Science & Tech", "22": "People & Blogs"}
 EXCLUDED_CATS = {"1", "2", "10", "15", "17", "19", "20", "23", "24", "25", "30", "43", "44"}
 
+EXCLUDED_COUNTRIES = {"IN"}  # by the country the channel sets on YouTube, even if it speaks English
+# Common romanised Hindi/Urdu words: two or more in a title means it isn't an English video.
+HINGLISH = set("kaise kare karen karein kya hai hain nahi nahin aur ke ki ka mein aap apna apne bina sirf paise kamaye kamao wala wale kyun kyu yeh sabse jaldi hoga karo banaye banao sikhe seekhe".split())
+
 units = 0
 
 
@@ -77,10 +81,12 @@ def iso_seconds(d):
 
 
 def looks_english(snip):
+    title = snip.get("title", "")
+    if re.search(r"[\u0900-\u0DFF]", title) or len(HINGLISH & set(re.findall(r"[a-z]+", title.lower()))) >= 2:
+        return False
     lang = (snip.get("defaultAudioLanguage") or snip.get("defaultLanguage") or "").lower()
     if lang:
         return lang.startswith("en")
-    title = snip.get("title", "")
     letters = [c for c in title if c.isalpha()]
     return bool(letters) and sum(c.isascii() for c in letters) / len(letters) > 0.95
 
@@ -133,10 +139,39 @@ def channel_baseline(cid, cache, now):
         "at": now.isoformat(),
         "median": median,
         "name": ch["snippet"]["title"],
+        "country": ch["snippet"].get("country", ""),
         "subs": int(ch["statistics"].get("subscriberCount", 0) or 0),
         "uploads": det,  # used once for free extra catches, not saved
     }
     return cache[cid]
+
+
+def is_excluded(country, snip):
+    """Indian channels; if the channel hides its country, go by Indian-English audio."""
+    if country in EXCLUDED_COUNTRIES:
+        return True
+    return not country and (snip.get("defaultAudioLanguage") or "").lower() == "en-in"
+
+
+def clean_languages(db, cache):
+    """Fill in missing channel countries, then drop excluded channels and non-English videos.
+    Costs 1 unit per 50 channels or videos; each one is checked once."""
+    need = [c for c in {o["cid"] for o in db.values()} | set(cache) if "country" not in cache.get(c, {})]
+    for i in range(0, len(need), 50):
+        r = call("channels", 1, part="snippet", id=",".join(need[i:i + 50]), maxResults=50)
+        if "items" not in r:
+            continue
+        found = {it["id"]: it["snippet"].get("country", "") for it in r["items"]}
+        for c in need[i:i + 50]:
+            # not cached yet: keep the country only, so its usual views get measured again
+            cache.setdefault(c, {"at": "2000-01-01T00:00:00+00:00", "median": None})["country"] = found.get(c, "")
+    for k in [k for k, o in db.items() if cache.get(o["cid"], {}).get("country") in EXCLUDED_COUNTRIES]:
+        del db[k]
+    for vid, it in video_details([k for k, o in db.items() if "en" not in o]).items():
+        if looks_english(it["snippet"]) and not is_excluded(cache[db[vid]["cid"]].get("country"), it["snippet"]):
+            db[vid]["en"] = 1
+        else:
+            del db[vid]
 
 
 def build_jobs(seeds, now):
@@ -158,6 +193,8 @@ def consider(v, base, niche, q, cutoff, db):
     vid, sn, st = v["id"], v["snippet"], v.get("statistics", {})
     if vid in db or not base.get("median") or base["median"] < MIN_MEDIAN:
         return False
+    if is_excluded(base.get("country"), sn):
+        return False
     secs = iso_seconds(v["contentDetails"].get("duration"))
     views = int(st.get("viewCount", 0) or 0)
     pub = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
@@ -175,7 +212,7 @@ def consider(v, base, niche, q, cutoff, db):
         "id": vid, "t": sn["title"], "c": sn["channelTitle"], "cid": sn["channelId"],
         "v": views, "m": int(base["median"]), "s": round(score, 1),
         "subs": base.get("subs", 0), "d": sn["publishedAt"][:10],
-        "dur": secs, "n": niche, "q": q, "l": likes,
+        "dur": secs, "n": niche, "q": q, "l": likes, "en": 1,
     }
     return True
 
@@ -204,6 +241,8 @@ def run(force=False):
     searches = 0
 
     try:
+        clean_languages(db, state["channels"])
+
         # One-time clean-up of entries saved before the ad/low-quality filters existed.
         old = [k for k, o in db.items() if "l" not in o]
         if old:
