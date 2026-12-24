@@ -118,7 +118,7 @@ function apply() {
   const cutoff = new Date(Date.now() - age * 864e5).toISOString().slice(0,10);
   const words = q.split(/\s+/).filter(Boolean);
   shown = all.filter(v => v.s >= min && v.d >= cutoff && (!niche || v.n === niche) &&
-    (!face || (v.f == null ? face === '1' : v.f === +face)) &&
+    (!face || v.f === +face) &&
     words.every(w => (v.t + ' ' + v.c).toLowerCase().includes(w)));
   shown.sort((a,b) => sort === 'd' ? b.d.localeCompare(a.d) : b[sort] - a[sort]);
   page = 0; $('list').innerHTML = ''; render();
@@ -126,13 +126,16 @@ function apply() {
 
 function render() {
   const slice = shown.slice(page * PAGE, (page + 1) * PAGE);
-  if (!shown.length) $('list').innerHTML = '<div class="empty">No outliers match. Try fewer words or a lower minimum.</div>';
+  const waiting = all.filter(v => v.f == null).length;
+  if (!shown.length) $('list').innerHTML = $('face').value && waiting === all.length
+    ? '<div class="empty">Videos are still being checked for faces. Choose “Both” to see them all for now.</div>'
+    : '<div class="empty">No outliers match. Try fewer words or a lower minimum.</div>';
   $('list').insertAdjacentHTML('beforeend', slice.map((v, i) => `
     <div class="row" data-i="${page * PAGE + i}">
       <div class="score ${v.s >= 50 ? 'huge' : v.s >= 20 ? 'big' : ''}">${sc(v.s)}×</div>
       <div><div class="title">${esc(v.t)}</div>
         <div class="sub"><b>${esc(v.c)}</b> · ${fmt(v.v)} views · usually ${fmt(v.m)} · ${ago(v.d)}</div></div>
-      <span class="tag">${v.f === 1 ? 'Face · ' : v.f === 0 ? 'Faceless · ' : ''}${esc(v.n)}</span>
+      <span class="tag">${v.f === 1 ? 'Face · ' : v.f === 0 ? 'Faceless · ' : 'Not checked yet · '}${esc(v.n)}</span>
     </div>`).join(''));
   page++;
   $('more').hidden = page * PAGE >= shown.length;
