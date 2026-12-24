@@ -1,0 +1,23 @@
+name: probe
+on: {push: {branches: [face-test], paths: ["t/probe.py"]}}
+permissions: {contents: write}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q open_clip_torch opencv-python-headless
+          Z=https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models
+          curl -sfL $Z/face_detection_yunet/face_detection_yunet_2023mar.onnx -o t/yunet.onnx
+          curl -sfL $Z/face_recognition_sface/face_recognition_sface_2021dec.onnx -o t/sface.onnx
+          ls -l t
+      - env: {YT_API_KEY: "${{ secrets.YT_API_KEY }}"}
+        run: python t/probe.py
+      - run: |
+          git config user.name outlier-bot; git config user.email outlier-bot@users.noreply.github.com
+          git add t/out; git commit -qm "probe output"; git push
