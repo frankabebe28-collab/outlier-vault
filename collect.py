@@ -10,6 +10,7 @@ refreshes view counts.
 """
 import json, os, re, statistics, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 API = "https://www.googleapis.com/youtube/v3/"
 KEY = os.environ.get("YT_API_KEY", "")
@@ -219,7 +220,19 @@ def consider(v, base, niche, q, cutoff, db):
     return True
 
 
-def run(force=False):
+def quota_day(t):
+    """YouTube's free quota resets at midnight Pacific time."""
+    return t.astimezone(ZoneInfo("America/Los_Angeles")).date()
+
+
+def auto_due(state, now):
+    """GitHub starts scheduled runs hours late, so several are booked per day.
+    Only the first one of each quota day collects; the rest stop here."""
+    last = state.get("last_auto")
+    return not last or quota_day(datetime.fromisoformat(last)) != quota_day(now)
+
+
+def run(force=False, auto=False):
     now = datetime.now(timezone.utc)
     state = load(STATE, {})
     state.setdefault("started", now.isoformat())
@@ -321,6 +334,8 @@ def run(force=False):
                          if (now - datetime.fromisoformat(c["at"])).days < 60}
     state["last_run"] = {"at": now.isoformat(), "added": added, "from_channel_scans": bonus, "searches": searches, "older_searches": older_searches, "units": units,
                          "phase": state["phase"], "total": len(db)}
+    if auto and searches:  # quota already used up = not counted, a later run tries again
+        state["last_auto"] = now.isoformat()
     videos = sorted(db.values(), key=lambda o: -o["s"])
     save(DATA, {"updated": now.isoformat(), "phase": state["phase"], "count": len(videos), "videos": videos}, compact=True)
     save(STATE, state)
@@ -328,6 +343,9 @@ def run(force=False):
 
 
 if __name__ == "__main__":
+    if "--due" in sys.argv:
+        print("run=" + ("yes" if auto_due(load(STATE, {}), datetime.now(timezone.utc)) else "no"))
+        sys.exit()
     if not KEY:
         sys.exit("Missing YT_API_KEY")
-    run(force="--force" in sys.argv)
+    run(force="--force" in sys.argv, auto="--auto" in sys.argv)
