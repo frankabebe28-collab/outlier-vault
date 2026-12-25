@@ -2,8 +2,11 @@
 5x+ their channel's usual views in the last 6 months, and saves them for the site.
 
 Runs on GitHub Actions. Needs the env var YT_API_KEY.
-Phase "fill": runs every day until the database is big enough.
-Phase "weekly": then runs once a week (Mondays) and refreshes view counts.
+Phase "fill": runs every day until the whole search list has been done once.
+Two of every three searches look at the last 30 days (over and over, so new
+uploads keep coming in); the third works back through the older months.
+Phase "weekly": then runs once a week (Mondays), newest videos only, and
+refreshes view counts.
 """
 import json, os, re, statistics, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -23,8 +26,7 @@ MIN_MEDIAN = 300         # channel must normally get at least this many views
 MIN_LIKE_RATE = 0.005    # likes/views; paid-ad videos get millions of views and almost no likes
 MAX_AGE_DAYS = 183       # last 6 months
 DAILY_BUDGET = 9000      # of the free 10,000 quota units/day
-FILL_TARGET = 8000       # switch to weekly when this many outliers...
-FILL_MAX_DAYS = 30       # ...or after this many days, whichever first
+BACKFILL_EVERY = 3       # every 3rd search goes to older months, the rest to the last 30 days
 CHANNEL_CACHE_DAYS = 14
 # YouTube categories that are NOT educational: film, autos, music, pets, sports,
 # travel, gaming, comedy, entertainment, news, shows, trailers
@@ -223,22 +225,24 @@ def run(force=False):
     state.setdefault("started", now.isoformat())
     state.setdefault("phase", "fill")
     state.setdefault("pointer", 0)
+    state.setdefault("fresh_pointer", 0)
     state.setdefault("channels", {})
     db = {o["id"]: o for o in load(DATA, {"videos": []}).get("videos", [])}
 
-    started = datetime.fromisoformat(state["started"])
-    if state["phase"] == "fill" and (len(db) >= FILL_TARGET or (now - started).days >= FILL_MAX_DAYS):
+    seeds = load(SEEDS, {})
+    jobs = build_jobs(seeds, now)
+    fresh_jobs = [j for j in jobs if j[3] == 0]  # last 30 days
+    if state["phase"] == "fill" and state["pointer"] >= len(jobs):
         state["phase"] = "weekly"
     if state["phase"] == "weekly" and now.weekday() != 0 and not force:
         print("Weekly phase: today is not Monday, nothing to do.")
         return
 
-    seeds = load(SEEDS, {})
-    jobs = build_jobs(seeds, now)
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
     added = 0
     bonus = 0
     searches = 0
+    older_searches = 0
 
     try:
         clean_languages(db, state["channels"])
@@ -269,7 +273,11 @@ def run(force=False):
                     o["s"] = round(o["v"] / o["m"], 1)
 
         while True:
-            niche, q, dur, month, cat = jobs[state["pointer"] % len(jobs)]
+            older = searches % BACKFILL_EVERY == BACKFILL_EVERY - 1 and state["pointer"] < len(jobs)
+            if older:
+                niche, q, dur, month, cat = jobs[state["pointer"]]
+            else:
+                niche, q, dur, month, cat = fresh_jobs[state["fresh_pointer"] % len(fresh_jobs)]
             win_end = now - timedelta(days=30 * month)
             win_start = now - timedelta(days=30 * (month + 1))
             params = dict(part="snippet", type="video", maxResults=50, videoDuration=dur,
@@ -282,8 +290,9 @@ def run(force=False):
                 params["videoCategoryId"] = cat
                 params["regionCode"] = "US"
             r = call("search", 100, **params)
-            state["pointer"] += 1
+            state["pointer" if older else "fresh_pointer"] += 1
             searches += 1
+            older_searches += older
             ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
             ids = [i for i in ids if i not in db]
             if not ids:
@@ -310,7 +319,7 @@ def run(force=False):
     db = {k: o for k, o in db.items() if o["d"] >= cutoff.strftime("%Y-%m-%d")}
     state["channels"] = {k: c for k, c in state["channels"].items()
                          if (now - datetime.fromisoformat(c["at"])).days < 60}
-    state["last_run"] = {"at": now.isoformat(), "added": added, "from_channel_scans": bonus, "searches": searches, "units": units,
+    state["last_run"] = {"at": now.isoformat(), "added": added, "from_channel_scans": bonus, "searches": searches, "older_searches": older_searches, "units": units,
                          "phase": state["phase"], "total": len(db)}
     videos = sorted(db.values(), key=lambda o: -o["s"])
     save(DATA, {"updated": now.isoformat(), "phase": state["phase"], "count": len(videos), "videos": videos}, compact=True)
